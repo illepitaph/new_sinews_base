@@ -26,8 +26,9 @@ export default function Issue10Bios() {
         <br />
         <br />
         <span className={styles.grayInverse}>JANCIE CREANEY</span> is a writer
-        from Montreal. Her work has appeared in UDP’s <i>Second Factory</i>, <i>American
-        Chordata</i>, <i>The Ex-Puritan</i>, and elsewhere. You can visit her website at
+        from Montreal. Her work has appeared in UDP’s <i>Second Factory</i>,{" "}
+        <i>American Chordata</i>, <i>The Ex-Puritan</i>, and elsewhere. You can
+        visit her website at
         <a
           className={styles.biosExternalLink}
           target="_blank"
@@ -35,9 +36,79 @@ export default function Issue10Bios() {
           href="https://jancie.neocities.org/"
         >
           {" "}
-          jancie.neocities.org 
+          jancie.neocities.org
         </a>
         .
+        <br />
+        <br />
+        <br />
+        <span className={styles.grayInverse}>CHEKWUBE DANLADI</span> is the
+        author of <i>Semiotics</i> (University of Georgia Press, 2020), winner
+        of the Cave Canem Poetry Prize, selected by Evie Shockley. She is also
+        the Writer-in-Residence at Occidental College and lives in Los Angeles.
+        More info at
+        <a
+          className={styles.biosExternalLink}
+          target="_blank"
+          rel="noreferrer"
+          href="https://codanladi.com/"
+        >
+          {" "}
+          codanladi.com
+        </a>
+        .
+        <br />
+        <br />
+        <br />
+        <span className={styles.grayInverse}>ADRIENNE RAPHEL</span> is the
+        author of <i>Thinking Inside the Box</i> and the poetry collections{" "}
+        <i>What Was It For</i>, <i>Our Dark Academia</i>, and the forthcoming{" "}
+        <i>Real Estate Fables</i>. She teaches at CUNY - Baruch College and
+        lives in Brooklyn.
+        <br />
+        <br />
+        <br />
+        <span className={styles.grayInverse}>ALEX NAI</span> is a political
+        scientist at the University of Amsterdam with extensive, award-winning
+        expertise on the dark side of human nature. His fiction has been
+        published in <i>Cleaver Magazine</i>, <i>ANMLY</i>, <i>Litro</i>,{" "}
+        <i>HEXFILED</i>, <i>Bottle Rocket</i>, <i>Does It Have Pockets</i>,{" "}
+        <i>Umbrella Factory</i>, and <i>new_sinews</i>. He lives exactly 125 km
+        from Baarle (both of them).
+        <a
+          className={styles.biosExternalLink}
+          target="_blank"
+          rel="noreferrer"
+          href="https://www.alexnaifiction.com/"
+        >
+          {" "}
+          www.alexnaifiction.com
+        </a>
+        .
+        <br />
+        <br />
+        <br />
+        <span className={styles.grayInverse}>REBECCA ARIEL PORTE</span> is a
+        member of the Core Faculty at Brooklyn Institute for Social Research.
+        Her recently completed manuscript is called{" "}
+        <i>On Earthly Delights: A Novel Theory of Paradise</i>.{" "}
+        <i>Impossible to Take Alive</i>, a book of essays about poems, is
+        forthcoming from University of Chicago Press.
+        <br />
+        <br />
+        <br />
+        <span className={styles.grayInverse}>OLGA MIKOLAIVNA</span> was born in
+        Kyiv and lives in Philadelphia. She co-curates <i>peel lit</i> wth Becca
+        Rae Rose and teaches at Temple University.
+        <br />
+        <br />
+        <br />
+        <span className={styles.grayInverse}>MIKE CORRAO</span> is a writer and
+        book designer. He&#8217;s the author of a dozen books including{" "}
+        <i>Gut Text</i>, <i>Rituals Performed in the Absence of Ganymede</i>, and{" "}
+        <i>Surface Studies</i>. As an editor, he runs the small press CLOAK,
+        where he publishes unconventional poetry and prose. His latest book,{" "}
+        <i>Being Towards Death</i>, is out now with Crop Circle Press.
         <br />
         <br />
         <br />
