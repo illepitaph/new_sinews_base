@@ -136,7 +136,7 @@ export default function Over() {
         “The old woman.”
         <br />
         <br />
-        “And
+        “And?”
         <br />
         <br />
         “A child.”
@@ -471,7 +471,7 @@ export default function Over() {
         <br />
         The limping girl could have eaten ten skillets of fish, ten skillets of
         cornbread. There was no fruit to be plucked from downed trees on a
-        beach. A little food had been almost worst than none. Her mind had
+        beach. A little food had been almost worse than none. Her mind had
         assumed more was coming, would come on demand. On the mattress in her
         room she tongued the last of the gummy cornbread from her teeth, licked
         her fishy fingers. Someone in the corridor was whistling. Then suddenly,
@@ -728,7 +728,7 @@ export default function Over() {
         <div className={styles.compactProse}>
           Stage 1, eyes close. Stage 2, eyelids quieten. Stage 3, muscles
           unclench. Stage 4, pulse slows, breathing slows, body temperature
-          drops… Confined to Deprivation, Connie surely was sleeping now.
+          drops… 
         </div>
         <br />
         <br />

@@ -103,10 +103,16 @@ export default function Issue10Bios() {
         <br />
         <br />
         <br />
+        <span className={styles.grayInverse}>KAT MEADS</span> is the author of
+        the speculative novel <i>Sleep</i>, longlisted for the Tiptree Award. She lives
+        in California.
+        <br />
+        <br />
+        <br />
         <span className={styles.grayInverse}>MIKE CORRAO</span> is a writer and
         book designer. He&#8217;s the author of a dozen books including{" "}
-        <i>Gut Text</i>, <i>Rituals Performed in the Absence of Ganymede</i>, and{" "}
-        <i>Surface Studies</i>. As an editor, he runs the small press CLOAK,
+        <i>Gut Text</i>, <i>Rituals Performed in the Absence of Ganymede</i>,
+        and <i>Surface Studies</i>. As an editor, he runs the small press CLOAK,
         where he publishes unconventional poetry and prose. His latest book,{" "}
         <i>Being Towards Death</i>, is out now with Crop Circle Press.
         <br />
