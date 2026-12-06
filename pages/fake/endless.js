@@ -56,7 +56,7 @@ export default function Endless() {
             <br />
             <span className={styles.marginFive}></span>
             <span className={styles.special}>
-              <span className={styles.uppercase}>w </span>
+              <span className={styles.uppercase}>h </span>
             </span>{" "}
             a<span className={styles.cursiveTwo}> l</span>{" "}
             <span className={styles.specialTwo}>l </span>
