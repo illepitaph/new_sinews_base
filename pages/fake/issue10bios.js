@@ -23,7 +23,25 @@ export default function Issue10Bios() {
       </CenterGrayTitle>
       <CenterBlackTitle>contributors</CenterBlackTitle>
       <StandardProse>
-</StandardProse>
+        <br />
+        <br />
+        <span className={styles.grayInverse}>JANCIE CREANEY</span> is a writer
+        from Montreal. Her work has appeared in UDP’s <i>Second Factory</i>, <i>American
+        Chordata</i>, <i>The Ex-Puritan</i>, and elsewhere. You can visit her website at
+        <a
+          className={styles.biosExternalLink}
+          target="_blank"
+          rel="noreferrer"
+          href="https://jancie.neocities.org/"
+        >
+          {" "}
+          jancie.neocities.org 
+        </a>
+        .
+        <br />
+        <br />
+        <br />
+      </StandardProse>
       <Footer />
     </>
   );

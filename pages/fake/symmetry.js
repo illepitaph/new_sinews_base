@@ -75,8 +75,8 @@ export default function Symmetry() {
           <span className={styles.nameIndent}>e</span> ... c
           <span className={styles.uppercase}>r</span>e
           <span className={styles.uppercase}>a </span> n
-          <span className={styles.nameIndent}>i</span>
-          <span className={styles.uppercase}>e</span> ... ...
+          <span className={styles.nameIndent}>e</span>
+          <span className={styles.uppercase}>y</span> ... ...
           <br />
         </span>
       </RightBlackTitle>
