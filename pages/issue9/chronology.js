@@ -348,31 +348,16 @@ export default function Chronology() {
         unravel fate, but the results are decidedly mixed—it becomes evident
         that what has happened in the past can’t be undone, only understood,
         like a procedural.
-         <br />
+           <br />
         <br />
-                <LeftGrayTitle>
-        <span className={styles.titleShadow}>
-          <span className={styles.inverseShadowUppercase}>l </span>
-           <span className={styles.alternateTitleColor}>i</span>
-            <span className={styles.specialCursiveOne}>s</span>
-          <span className={styles.alternateTitleColor}>a </span><br/>
-
-          <span className={styles.inverseShadowUppercase}>h </span>
-          <span className={styles.skewDown}>
-            <span className={styles.alternateTitleColor}>s </span>
-          <span className={styles.inverseShadow}>i</span>
-            <span className={styles.alternateTitleColorTwo}>a</span>
-             <span className={styles.skewDown}></span>
-             <span className={styles.inverseShadowUppercase}>o </span>
-             
-          </span><br/><br/><br/>
-            <span className={styles.inverseShadowUppercase}>
-          {" "}
-          chen{" "}
-        </span>
-          </span>
-          
-      </LeftGrayTitle>
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
         <br />
         <br />
         <br />
