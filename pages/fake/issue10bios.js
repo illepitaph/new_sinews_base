@@ -88,6 +88,15 @@ export default function Issue10Bios() {
         <br />
         <br />
         <br />
+        <span className={styles.grayInverse}>LIOLA MATTHEIS</span> is a poet and
+        theorist based in Berlin. Her poetic practice plays with formal
+        constraints and is driven by abstraction. She has recently published
+        poetry with <i>TABLOID Press</i>, <i>Cutt Press</i>, <i>Tagvverk</i>, and <i>Arts of the Working
+        Class</i>, among others. <i>Birth Enthusiastic</i>, a chapbook, is forthcoming
+        with Topos Press in 2027. Liola is invested in the performance of text.
+        <br />
+        <br />
+        <br />
         <span className={styles.grayInverse}>REBECCA ARIEL PORTE</span> is a
         member of the Core Faculty at Brooklyn Institute for Social Research.
         Her recently completed manuscript is called{" "}
@@ -104,8 +113,8 @@ export default function Issue10Bios() {
         <br />
         <br />
         <span className={styles.grayInverse}>KAT MEADS</span> is the author of
-        the speculative novel <i>Sleep</i>, longlisted for the Tiptree Award. She lives
-        in California.
+        the speculative novel <i>Sleep</i>, longlisted for the Tiptree Award.
+        She lives in California.
         <br />
         <br />
         <br />
