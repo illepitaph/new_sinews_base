@@ -11,7 +11,7 @@ import { airPlantGrids, fakeGeoMagResults } from "../../lib/airPlantUtils.js";
 Airplant.title = "brandan_griffin ~ airplant — new_sinews";
 Airplant.pieceName = "brandan_griffin ~ airplant — new_sinews";
 Airplant.description = "_BRANDAN GRIFFIN_poetry_AIRPLANT_new_sinews_issue10_";
-Airplant.image = "https://www.newnewsinews.com/images/GriffinBackground.jpg";
+Airplant.image = "https://www.newnewsinews.com/images/AirplantBackground.jpg";
 
 import { useState, useEffect } from "react";
 import { useQuery } from "react-query";
@@ -247,7 +247,7 @@ export default function Airplant() {
 
     return (
       <>
-        <Header headerBackground="griffinBackground" />
+        <Header headerBackground="airplantBackground" />
         <br />
         <br /> <br />
         <br />

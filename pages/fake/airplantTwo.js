@@ -11,14 +11,14 @@ import { airPlantGrids } from "../../lib/airPlantUtils.js";
 AirplantTwo.title = "brandan_griffin ~ airplant — new_sinews";
 AirplantTwo.pieceName = "brandan_griffin ~ airplant — new_sinews";
 AirplantTwo.description = "_BRANDAN GRIFFIN_poetry_AIRPLANT_new_sinews_issue10_";
-AirplantTwo.image = "https://www.newnewsinews.com/images/GriffinBackground.jpg";
+AirplantTwo.image = "https://www.newnewsinews.com/images/AirplantBackground.jpg";
 
 export default function AirplantTwo() {
   {
     return (
       <>
         <Head />
-        <Header headerBackground="griffinBackground" />
+        <Header headerBackground="airplantBackground" />
 
         <CenterGrayTitle>
           <span className={styles.titleShadow}>
