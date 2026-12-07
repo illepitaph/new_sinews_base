@@ -519,10 +519,9 @@
   position: absolute;
   color:black;
   left: 55vw;
-  top: 0.1vh;
-  font-size:2.2rem;
+  top: 1.1vh;
+  font-size:1.4rem;
   text-shadow: 1px 1px 5px black;
-  font-family: "bickham-script-pro-3", sans-serif;
   text-transform:lowercase;
   opacity:0.6;
   animation: pulse 3s linear infinite;
@@ -531,13 +530,12 @@
 .boxThirtyOne {
   position: absolute;
   left: 55.5vw;
-  top: 0.1vh;
-  font-size:2.2rem;
+  top: 1.1vh;
+  font-size:1.2rem;
   text-shadow: 1px 1px 5px black;
-  font-family: "bickham-script-pro-3", sans-serif;
   text-transform:lowercase;
   opacity:0.6;
-  animation: pulse 2s linear infinite;
+  animation: pulse 4s linear infinite;
 }
 
 .boxThirtyTwo {
