@@ -401,6 +401,22 @@
  }  
 }
 
+@media (max-width: 667px) and (orientation: landscape) {
+
+  .authorName {
+    font-size:3.2rem;
+  }
+
+ .ellipses {
+  letter-spacing: 0.1rem;
+ }  
+
+
+  .skew {
+    transform: skew(0deg, -0.4deg);
+  }
+}
+
 @media (max-width: 541px) and (orientation: portrait) {
 
   .titleShadow {
