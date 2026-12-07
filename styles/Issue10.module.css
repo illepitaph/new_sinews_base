@@ -555,11 +555,11 @@
   position: absolute;
   left: 86vw;
   top: 95.1vh;
-  font-size:1.2rem;
+  font-size:1.3rem;
   text-shadow: 1px 1px 5px black;
   text-transform:lowercase;
   opacity:0.6;
-  animation: pulse 3s linear infinite;
+  animation: pulse 4s linear infinite;
 }
 
 @media (max-width: 933px) and (orientation: landscape) {
