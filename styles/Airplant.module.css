@@ -390,7 +390,7 @@
   }
 }
 
-@media (max-width: 667px) and (orientation: landscape) {
+@media (max-width: 761px) and (orientation: landscape) {
 
   .authorName {
     font-size:3.5rem;
