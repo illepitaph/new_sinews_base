@@ -331,48 +331,6 @@
   letter-spacing: 1.8rem;
 }
 
-@media (width: 1194px) and (height: 834px) {
-  .poem {
-    max-width: 90vw;
-    margin-left: 9vw;
-  }
-}
-
-@media (width: 1180px) and (height: 820px) {
-  .poem {
-    max-width: 90vw;
-    margin-left: 9vw;
-  }
-}
-
-@media (width: 1080px) and (height: 810px) {
-  .poem {
-    max-width: 90vw;
-    margin-left: 9vw;
-  }
-}
-
-@media (width: 1024px) and (height: 1366px) {
-  .poem {
-    max-width: 94vw;
-    margin-left: 6vw;
-  }
-}
-
-@media (width: 1024px) and (height: 768px) {
-  .poem {
-    max-width: 94vw;
-    margin-left: 6vw;
-  }
-}
-
-@media (width: 1024px) and (height: 600px) {
-  .poem {
-    max-width: 90vw;
-    margin-left: 9vw;
-  }
-}
-
 @media (max-width: 961px) and (orientation: portrait) {
    .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
     font-size: 2.8rem;
