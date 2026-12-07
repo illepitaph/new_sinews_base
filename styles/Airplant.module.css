@@ -331,197 +331,123 @@
   letter-spacing: 1.8rem;
 }
 
-@media (width: 1368px) and (height: 912px) {
-  .poem {
-    font-size: 1.05rem;
-  }
-}
-
-@media (width: 1366px) and (height: 1024px) {
-  .poem {
-    font-size: 1.05rem;
-  }
-}
-
-@media (width: 1280px) and (height: 800px) {
-  .poem {
-    font-size: 1.02rem;
-  }
-}
-
 @media (width: 1194px) and (height: 834px) {
   .poem {
-    font-size: 0.97rem;
+    max-width: 90vw;
+    margin-left: 9vw;
   }
 }
 
 @media (width: 1180px) and (height: 820px) {
   .poem {
-    font-size: 0.95rem;
+    max-width: 90vw;
+    margin-left: 9vw;
   }
 }
 
 @media (width: 1080px) and (height: 810px) {
   .poem {
-    font-size: 0.9rem;
+    max-width: 90vw;
+    margin-left: 9vw;
   }
 }
 
 @media (width: 1024px) and (height: 1366px) {
   .poem {
-    font-size: 0.84rem;
+    max-width: 94vw;
+    margin-left: 6vw;
   }
 }
 
 @media (width: 1024px) and (height: 768px) {
   .poem {
-    font-size: 0.84rem;
+    max-width: 94vw;
+    margin-left: 6vw;
   }
 }
 
 @media (width: 1024px) and (height: 600px) {
   .poem {
-    font-size: 0.84rem;
+    max-width: 90vw;
+    margin-left: 9vw;
   }
 }
 
-@media (max-width: 932px) and (orientation: landscape) {
-  .poem {
-    font-size: 0.77rem;
+@media (max-width: 961px) and (orientation: portrait) {
+   .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+    font-size: 2.8rem;
   }
 }
 
-@media (width: 912px) and (height: 1368px) {
-  .poem {
-    font-size: 0.78rem;
-  }
-}
-
-@media (max-width: 884px) and (orientation: landscape) {
-  .poem {
-    font-size: 0.74rem;
-  }
-}
-
-@media (max-width: 855px) and (orientation: landscape) {
-  .poem {
-    font-size: 0.71rem;
-  }
-}
-
-@media (max-width: 854px) and (orientation: portrait) {
-  .poem {
-    font-size: 0.65rem;
+@media (max-width: 933px) and (orientation: landscape) {
+   .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+    font-size: 2.5rem;
   }
 }
 
 @media (max-width: 813px) and (orientation: landscape) {
-  .poem {
-    font-size: 0.63rem;
+ 
+  .titleShadow {
+   font-size:2rem;
   }
-}
 
-@media (max-width: 801px) and (orientation: portrait) {
   .poem {
-    font-size: 0.61rem;
+    max-width: 95vw;
+    margin-left: 4vw;
+    font-size:1.1rem;
   }
+  
 }
 
 @media (max-width: 761px) and (orientation: landscape) {
-  .titleShadow,
-  .inverseShadow,
-  .inverseShadowAlternate,
-  .mintAlternate {
-    font-size: 2.2rem;
-  }
+ 
+  .titleShadow {
+   font-size:1.6rem;
+    }
 
   .poem {
-    font-size: 0.61rem;
+    font-size:0.9rem;
   }
-}
-
-@media (width: 720px) and (height: 540px) {
-  .titleShadow,
-  .inverseShadow,
-  .inverseShadowAlternate,
-  .mintAlternate {
-    font-size: 2.2rem;
-  }
-
-  .poem {
-    font-size: 0.6rem;
-  }
+  
 }
 
 @media (max-width: 668px) and (orientation: landscape) {
+
+  .titleShadow {
+    letter-spacing: 0;
+   }
+
   .poem {
-    font-size: 0.53rem;
+    max-width: 98vw;
+    margin-left: 1vw;
+    white-space: pre-wrap;
   }
 }
 
 @media (max-width: 541px) and (orientation: portrait) {
-  .titleShadow,
-  .inverseShadow,
-  .inverseShadowAlternate,
-  .mintAlternate {
-    font-size: 2.2rem;
-  }
-
-  .bareHeader {
-    font-size: 1.4rem;
-  }
-
-  .poemTitleContainer {
-    font-size: 1.7rem;
-  }
-
-  .poem {
-    font-size: 0.4rem;
-  }
-}
-
-@media (max-width: 431px) and (orientation: portrait) {
-  .poem {
-    font-size: 0.37rem;
-  }
-}
-
-@media (max-width: 394px) and (orientation: portrait) {
-  .bareHeader {
-    font-size: 1.3rem;
-  }
-
-  .poem {
-    font-size: 0.34rem;
+  .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+    font-size: 1.6rem;
   }
 }
 
 @media (max-width: 361px) and (orientation: portrait) {
-  .bareHeader {
-    font-size: 1.2rem;
-  }
 
-  .poem {
-    font-size: 0.32rem;
-  }
-}
-
-@media (max-width: 321px) and (orientation: portrait) {
-  .bareHeader {
-    font-size: 1.1rem;
-  }
-
-  .poem {
-    font-size: 0.3rem;
+   .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+    font-size: 1.4rem;
   }
 }
 
 @media (max-width: 281px) and (orientation: portrait) {
-  .bareHeader {
-    font-size: 1rem;
+  .titleShadow {
+    font-size: 1.15rem;
+  }
+
+  .poemTitle {
+    font-size: 1.5rem;
+    margin-left: 5vw;
   }
 
   .poem {
-    font-size: 0.27rem;
+    font-size: 0.55rem;
   }
 }
