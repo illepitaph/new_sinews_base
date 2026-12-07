@@ -130,9 +130,18 @@ export default function Issue10() {
         <div className={styles.boxTwentyFour}>issue10++</div>
         <div className={styles.boxTwentyFive}>issue10++</div>
         <div className={styles.boxTwentySix}>issue10++</div>
-         <div className={styles.boxTwentySeven}>issue10++</div>
-         <div className={styles.boxTwentySeven}>issue10++</div>
-          <div className={styles.boxTwentyEight}>issue10++</div>
+        <div className={styles.boxTwentySeven}>issue10++</div>
+        <div className={styles.boxTwentySeven}>issue10++</div>
+        <div className={styles.boxTwentyEight}>issue10++</div>
+        <div className={styles.boxTwentyNine}>new_sinews</div>
+        <div className={styles.boxTwentyNine}>new_sinews</div>
+        <div className={styles.boxThirty}>new_sinews</div>
+        <div className={styles.boxThirty}>new_sinews</div>
+        <div className={styles.boxThirtyOne}>new_sinews</div>
+        <div className={styles.boxThirtyOne}>new_sinews</div>
+         <div className={styles.boxThirtyTwo}>new_sinews</div>
+        <div className={styles.boxThirtyTwo}>new_sinews</div>
+         <div className={styles.boxThirtyThree}>new_sinews</div>
       </div>
     </>
   );

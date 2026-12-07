@@ -491,6 +491,65 @@
   animation: pulse 1s linear infinite;
 }
 
+.boxTwentyNine {
+  position: absolute;
+  color:white;
+  left: 5vw;
+  top: 28vh;
+  font-size:1.2rem;
+  text-shadow: 1px 1px 5px black;
+  text-transform:lowercase;
+  opacity:1;
+  animation: pulse 3s linear infinite;
+}
+
+.boxThirty {
+  position: absolute;
+  color:black;
+  left: 55vw;
+  top: 0.1vh;
+  font-size:2.2rem;
+  text-shadow: 1px 1px 5px black;
+  font-family: "bickham-script-pro-3", sans-serif;
+  text-transform:lowercase;
+  opacity:0.6;
+  animation: pulse 3s linear infinite;
+}
+
+.boxThirtyOne {
+  position: absolute;
+  left: 55.5vw;
+  top: 0.1vh;
+  font-size:2.2rem;
+  text-shadow: 1px 1px 5px black;
+  font-family: "bickham-script-pro-3", sans-serif;
+  text-transform:lowercase;
+  opacity:0.6;
+  animation: pulse 3s linear infinite;
+}
+
+.boxThirtyTwo {
+  position: absolute;
+  left: 86vw;
+  top: 95vh;
+  font-size:1.2rem;
+  text-shadow: 1px 1px 5px black;
+  text-transform:lowercase;
+  opacity:0.6;
+  animation: pulse 3s linear infinite;
+}
+
+.boxThirtyThree {
+  position: absolute;
+  left: 86vw;
+  top: 95.1vh;
+  font-size:1.2rem;
+  text-shadow: 1px 1px 5px black;
+  text-transform:lowercase;
+  opacity:0.6;
+  animation: pulse 3s linear infinite;
+}
+
 @media (max-width: 933px) and (orientation: landscape) {
   .bodyContainer {
     font-size: 0.45rem;
