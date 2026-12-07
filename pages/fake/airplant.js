@@ -285,9 +285,12 @@ export default function Airplant() {
         <br />
         <br />
         <br />
+            <br />
+        <br />
+        <br />
         <h3 className={styles.orientationText}>
           {" "}
-          wait wait what on earth is this ??
+          er ... wait wait what on earth is this ??
           <br />
           <br />
           click{" "}

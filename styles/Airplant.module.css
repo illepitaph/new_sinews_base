@@ -95,6 +95,7 @@
 }
 
 .introText {
+  margin: 0 8vw auto;
   font-size: 3.2rem;
   font-family: "base-9-sans", sans-serif;
   color: #aaf0d1;
