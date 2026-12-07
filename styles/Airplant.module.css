@@ -331,6 +331,12 @@
   letter-spacing: 1.8rem;
 }
 
+@media (width: 1024px) and (height: 768px) {
+  .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+    font-size: 3rem;
+  }
+}
+
 @media (max-width: 961px) and (orientation: portrait) {
    .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
     font-size: 2.8rem;
@@ -339,7 +345,13 @@
 
 @media (max-width: 933px) and (orientation: landscape) {
    .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
-    font-size: 2.5rem;
+    font-size: 2.3rem;
+  }
+}
+
+@media (max-width: 769px) and (orientation: portrait) {
+  .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+    font-size: 2.4rem;
   }
 }
 
@@ -349,9 +361,15 @@
   }
 }
 
-@media (max-width: 361px) and (orientation: portrait) {
+@media (max-width: 415px) and (orientation: portrait) {
+  .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 375px) and (orientation: portrait) {
 
    .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
-    font-size: 1.4rem;
+    font-size: 1.23rem;
   }
 }
