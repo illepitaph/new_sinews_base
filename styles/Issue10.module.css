@@ -355,6 +355,142 @@
   animation: pulse 9s linear infinite;
 }
 
+.boxTwentyThree {
+  position: absolute;
+  background-color: white;
+  color:black;
+  height: auto;
+  width: auto;
+  left: 9vw;
+  top: 5vh;
+  box-shadow: 3px 3px 10px black;
+  padding: 0 5px;
+  text-shadow: 1px 1px 10px white;
+  text-transform:lowercase;
+  font-style: italic;
+  opacity:0.3;
+  animation: pulse 1s linear infinite;
+}
+
+.boxTwentyThreeHalf {
+  position: absolute;
+  background-color: white;
+  color:black;
+  height: auto;
+  width: auto;
+  left: 9.1vw;
+  top: 5vh;
+  box-shadow: 3px 3px 10px black;
+  padding: 0 5px;
+  text-shadow: 1px 1px 10px white;
+  text-transform:lowercase;
+  font-style: italic;
+  opacity:0.3;
+  animation: pulse 1s linear infinite;
+}
+
+.boxTwentyFour {
+  position: absolute;
+  background-color: white;
+  color:black;
+  height: auto;
+  width: auto;
+  left: 59vw;
+  top: 45vh;
+  box-shadow: 3px 3px 10px black;
+  padding: 0 5px;
+  text-shadow: 1px 1px 10px white;
+  text-transform:lowercase;
+  font-style: italic;
+  opacity:0.5;
+  animation: pulse 4s linear infinite;
+}
+
+.boxTwentyFour {
+  position: absolute;
+  background-color: white;
+  color:black;
+  height: auto;
+  width: auto;
+  left: 59vw;
+  top: 47vh;
+  box-shadow: 3px 3px 10px black;
+  padding: 0 5px;
+  text-shadow: 1px 1px 10px white;
+  text-transform:lowercase;
+  font-style: italic;
+  opacity:0.5;
+  animation: pulse 4s linear infinite;
+}
+
+.boxTwentyFive {
+  position: absolute;
+  background-color: white;
+  color:black;
+  height: auto;
+  width: auto;
+  left: 11vw;
+  top: 81vh;
+  box-shadow: 3px 3px 10px black;
+  padding: 0 5px;
+  text-shadow: 1px 1px 10px white;
+  text-transform:lowercase;
+  font-style: italic;
+  opacity:0.5;
+  animation: pulse 2s linear infinite;
+}
+
+.boxTwentySix {
+  position: absolute;
+  background-color: white;
+  color:black;
+  height: auto;
+  width: auto;
+  left: 11.2vw;
+  top: 81vh;
+  box-shadow: 3px 3px 10px black;
+  padding: 0 5px;
+  text-shadow: 1px 1px 10px white;
+  text-transform:lowercase;
+  font-style: italic;
+  opacity:0.5;
+  animation: pulse 2s linear infinite;
+}
+
+.boxTwentySeven {
+  position: absolute;
+  background-color: white;
+  color:black;
+  height: auto;
+  width: auto;
+  left: 84vw;
+  top: 7vh;
+  box-shadow: 3px 3px 10px black;
+  padding: 0 5px;
+  text-shadow: 1px 1px 10px white;
+  text-transform:lowercase;
+  font-style: italic;
+  opacity:0.5;
+  animation: pulse 1s linear infinite;
+}
+
+.boxTwentyEight {
+  position: absolute;
+  background-color: white;
+  color:black;
+  height: auto;
+  width: auto;
+  left: 84.1vw;
+  top: 7.2vh;
+  box-shadow: 3px 3px 10px black;
+  padding: 0 5px;
+  text-shadow: 1px 1px 10px white;
+  text-transform:lowercase;
+  font-style: italic;
+  opacity:0.5;
+  animation: pulse 1s linear infinite;
+}
+
 @media (max-width: 933px) and (orientation: landscape) {
   .bodyContainer {
     font-size: 0.45rem;

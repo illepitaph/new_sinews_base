@@ -119,6 +119,20 @@ export default function Issue10() {
             about
           </Link>
         </div>
+        <div className={styles.boxTwentyThree}>issue10++</div>
+        <div className={styles.boxTwentyThree}>issue10++</div>
+        <div className={styles.boxTwentyThreeHalf}>issue10++</div>
+        <div className={styles.boxTwentyFour}>issue10++</div>
+        <div className={styles.boxTwentyFour}>issue10++</div>
+        <div className={styles.boxTwentyFour}>issue10++</div>
+        <div className={styles.boxTwentyFour}>issue10++</div>{" "}
+        <div className={styles.boxTwentyFour}>issue10++</div>
+        <div className={styles.boxTwentyFour}>issue10++</div>
+        <div className={styles.boxTwentyFive}>issue10++</div>
+        <div className={styles.boxTwentySix}>issue10++</div>
+         <div className={styles.boxTwentySeven}>issue10++</div>
+         <div className={styles.boxTwentySeven}>issue10++</div>
+          <div className={styles.boxTwentyEight}>issue10++</div>
       </div>
     </>
   );
