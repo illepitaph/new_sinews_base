@@ -170,11 +170,6 @@
 
 .skew {
   display: inline-block;
-  transform: skew(19deg, 1.4deg);
-}
-
-.skew {
-  display: inline-block;
   transform: skew(-29deg, -1.4deg);
 }
 
@@ -331,6 +326,12 @@
   letter-spacing: 1.8rem;
 }
 
+@media (width: 1280px) and (height: 800px) {
+  .ellipses {
+    letter-spacing: 0.3rem;
+  }
+}
+
 @media (width: 1024px) and (height: 768px) {
   .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
     font-size: 3rem;
@@ -341,23 +342,91 @@
    .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
     font-size: 2.8rem;
   }
+
+  .pushLeft {
+  margin-right: 5vw;
+}
+
+.pushRight {
+  display: inline-block;
+  margin-left: 1vw;
+}
 }
 
 @media (max-width: 933px) and (orientation: landscape) {
    .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
     font-size: 2.3rem;
   }
-}
 
-@media (max-width: 769px) and (orientation: portrait) {
-  .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
-    font-size: 2.4rem;
+  .introText {
+    font-size:2rem;
+    text-shadow:
+    2px 2px black,
+    3px 3px white,
+    4px 4px 10px black;
+    opacity:0.7;
+  }
+
+  .click {
+    font-size:2rem;
   }
 }
 
+@media (max-width: 802px) and (orientation: portrait) {
+  .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+    font-size: 2.4rem;
+  }
+
+   .authorName {
+    font-size:4.1rem;
+  }
+
+    .ellipses {
+    letter-spacing: 0.3rem;
+  }
+
+    .click {
+    font-size:2rem;
+  }
+}
+
+@media (max-width: 667px) and (orientation: landscape) {
+
+  .authorName {
+    font-size:3.5rem;
+  }
+
+ .ellipses {
+  letter-spacing: 0.2rem;
+ }  
+}
+
 @media (max-width: 541px) and (orientation: portrait) {
+
+  .titleShadow {
+    font-size:4rem;
+  }
+
+  .authorName, .inverseShadow {
+    font-size:3.5rem;
+    letter-spacing: 0.1rem;
+  }
+
+  .introText {
+    font-size:2rem;
+    text-shadow:
+    2px 2px black,
+    3px 3px white,
+    4px 4px 10px black;
+    opacity:0.7;
+  }
+
   .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
     font-size: 1.6rem;
+  }
+
+  .skew {
+    transform: skew(0deg, -0.4deg);
   }
 }
 
