@@ -386,7 +386,7 @@
   text-transform:lowercase;
   font-style: italic;
   opacity:0.3;
-  animation: pulse 1s linear infinite;
+  animation: pulse 2s linear infinite;
 }
 
 .boxTwentyFour {
@@ -420,7 +420,7 @@
   text-transform:lowercase;
   font-style: italic;
   opacity:0.5;
-  animation: pulse 4s linear infinite;
+  animation: pulse 3s linear infinite;
 }
 
 .boxTwentyFive {
@@ -454,7 +454,7 @@
   text-transform:lowercase;
   font-style: italic;
   opacity:0.5;
-  animation: pulse 2s linear infinite;
+  animation: pulse 3s linear infinite;
 }
 
 .boxTwentySeven {
@@ -488,7 +488,7 @@
   text-transform:lowercase;
   font-style: italic;
   opacity:0.5;
-  animation: pulse 1s linear infinite;
+  animation: pulse 2s linear infinite;
 }
 
 .boxTwentyNine {
@@ -525,7 +525,7 @@
   font-family: "bickham-script-pro-3", sans-serif;
   text-transform:lowercase;
   opacity:0.6;
-  animation: pulse 3s linear infinite;
+  animation: pulse 2s linear infinite;
 }
 
 .boxThirtyTwo {
