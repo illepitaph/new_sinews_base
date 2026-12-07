@@ -503,6 +503,18 @@
   animation: pulse 3s linear infinite;
 }
 
+.boxTwentyNinePointFive {
+  position: absolute;
+  color:white;
+  left: 5.1vw;
+  top: 28vh;
+  font-size:1.2rem;
+  text-shadow: 1px 1px 5px black;
+  text-transform:lowercase;
+  opacity:1;
+  animation: pulse 5s linear infinite;
+}
+
 .boxThirty {
   position: absolute;
   color:black;
