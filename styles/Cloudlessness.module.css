@@ -263,7 +263,7 @@ transform: rotateZ(5deg);
   }
 }
 
-@media (max-width: 361px) and (orientation: portrait) {
+@media (max-width: 376px) and (orientation: portrait) {
 
   .titleShadow {
     font-size: 2rem;
