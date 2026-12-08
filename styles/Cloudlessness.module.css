@@ -136,16 +136,13 @@ transform: rotateZ(5deg);
   }
 }
 
-@media (max-width: 961px) and (orientation: portrait) {
-  .poem {
-    max-width: 98vw;
-    margin-left: 2vw;
-    font-size:1rem;
-    white-space: pre-wrap;
-  }
-}
+@media (max-width: 969px) and (orientation: landscape) {
 
-@media (max-width: 957px) and (orientation: landscape) {
+  .titleShadow {
+    display:inline-block;
+    margin-top:25vh;
+  }
+  
   .nameHeight {
     line-height: 15vh;
   }
@@ -157,6 +154,15 @@ transform: rotateZ(5deg);
   .poem {
     max-width: 97vw;
     margin-left: 2vw;
+    white-space: pre-wrap;
+  }
+}
+
+@media (max-width: 961px) and (orientation: portrait) {
+  .poem {
+    max-width: 98vw;
+    margin-left: 2vw;
+    font-size:1rem;
     white-space: pre-wrap;
   }
 }
