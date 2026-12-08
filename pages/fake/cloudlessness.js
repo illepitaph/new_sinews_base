@@ -202,107 +202,107 @@ export default function Cloudlessness() {
       <br />
       <br />
       <pre className={styles.poem}>
-        {`        The weather opened that millennial day, exuberant as an instrument.
-        What human is a malevolence.
-        The murder-suicide spectacle owned my country with its own hate. 
-        There was a gap in the bluest fall on record, that meant to be filled,
-        The world, driven by holy war.
-        At the end of joy there was enjoyment, anomie’s clear-sightedness,
-        To the end. To read for delight.
-        There was an old slant of light, believe, love-renewal, in prejudice.
-        And the blood-scent marked all, in sign, a nostalgia for the present.
+        {`The weather opened that millennial day, exuberant as an instrument.
+What human is a malevolence.
+The murder-suicide spectacle owned my country with its own hate. 
+There was a gap in the bluest fall on record, that meant to be filled,
+The world, driven by holy war.
+At the end of joy there was enjoyment, anomie’s clear-sightedness,
+To the end. To read for delight.
+There was an old slant of light, believe, love-renewal, in prejudice.
+And the blood-scent marked all, in sign, a nostalgia for the present.
 
-        The blue fall part played the hunted up tempo, golden in friendship.
-        The white roses were anxious.
-        The ramparts in the black box muted a horn’s plenty with the dying.
-        The love your expressiveness, 
-        The share in all the death of youth, slivered my heart to pieces with.
-        The part I played was Horatio.
-        The poem I gave you was called Thomas; its rose was called Glenn.
-        The terror was the declaration.
-        The songs of war I hurt you for played in silence all sense betrayed.
+The blue fall part played the hunted up tempo, golden in friendship.
+The white roses were anxious.
+The ramparts in the black box muted a horn’s plenty with the dying.
+The love your expressiveness, 
+The share in all the death of youth, slivered my heart to pieces with.
+The part I played was Horatio.
+The poem I gave you was called Thomas; its rose was called Glenn.
+The terror was the declaration.
+The songs of war I hurt you for played in silence all sense betrayed.
         
-        My neighbor the bullet rang out—here—where it is always almost
-        Mourning, and debt, whiteness, and the web of dues, engulfed in it.
-        What I had I had stolen for me,
-        For me. It varied, with the part,
-        With finance’s wars’ apparatus,
-        With the rendering of the flesh, from cruelty, a bone-dry difference.
-        Music played the blue fall part.
-        Assault weapons and population transfers played the materials part.
-        And, as for me, I played the part that you wished to play (in secret).
+My neighbor the bullet rang out—here—where it is always almost
+Mourning, and debt, whiteness, and the web of dues, engulfed in it.
+What I had I had stolen for me,
+For me. It varied, with the part,
+With finance’s wars’ apparatus,
+With the rendering of the flesh, from cruelty, a bone-dry difference.
+Music played the blue fall part.
+Assault weapons and population transfers played the materials part.
+And, as for me, I played the part that you wished to play (in secret).
         
-        Through the scope, I saw the world as the target, distance covered
-        By the deterritorialization part.
-        What ran through me, through the scope, was the circle of the sky.
-        The madness was a part of me.
-        The slave markets of the world are underwritten by its free market.
-        Stripped bare of resources, water, grain, autonomy, value, and rule.
-        That part of me played its part.
-        What part of you played a part.
-        God is love, Beckett had a mouth play for it to be said by a woman.
+Through the scope, I saw the world as the target, distance covered
+By the deterritorialization part.
+What ran through me, through the scope, was the circle of the sky.
+The madness was a part of me.
+The slave markets of the world are underwritten by its free market.
+Stripped bare of resources, water, grain, autonomy, value, and rule.
+That part of me played its part.
+What part of you played a part.
+God is love, Beckett had a mouth play for it to be said by a woman.
         
-        This is a theater, visible, even in anarchy’s blocking, of eternal war.
-        Some words ascribed to names.
-        In a translation, Hölderlin wrote, “Everything’s a test, say the gods.”
-        This is a poem, without regard.
-        O, Satan, whence comest thou.
-        I have been wandering around the earth, going back and forth on it.
-        This is a poem, as it must exist.
-        If you aren’t keen I don’t understand at all, death said to me, friend.
-        I’ve met you, somewhere before the rainbow, before the light goest.
+This is a theater, visible, even in anarchy’s blocking, of eternal war.
+Some words ascribed to names.
+In a translation, Hölderlin wrote, “Everything’s a test, say the gods.”
+This is a poem, without regard.
+O, Satan, whence comest thou.
+I have been wandering around the earth, going back and forth on it.
+This is a poem, as it must exist.
+If you aren’t keen I don’t understand at all, death said to me, friend.
+I’ve met you, somewhere before the rainbow, before the light goest.
         
-        The blue fall part, crisp at mid-morn, bred evil.
-        The theater of cruelty: the absolute in red-shift.
-        Cruelty through the scope.
-        Your hair fell in your eyes.
-        For he so loved you, Satan promised the world.
-        No rights in romance. Total recall.
-        No reason to refuse being a person in the world.
-        Severe clear. Let shine on her face,
-        In the forgetting hour, God’s all-tender mercies.
+The blue fall part, crisp at mid-morn, bred evil.
+The theater of cruelty: the absolute in red-shift.
+Cruelty through the scope.
+Your hair fell in your eyes.
+For he so loved you, Satan promised the world.
+No rights in romance. Total recall.
+No reason to refuse being a person in the world.
+Severe clear. Let shine on her face,
+In the forgetting hour, God’s all-tender mercies.
         
-        Mass murder and suicide are fighting for the most fearsome honor,
-        Revenge and resistance, bound
-        To: “He that hath a will to die by himself fears it not from another.
-        Envelop me in music. I cannot
-        Live without. Of death, same is true. Nothing before a life can act.
-        To put in mind the end part. O
-        Trite mourning at signal death:
-        The recondite. I shall weep, to
-        Weep for my share. Coriolanus, armed to the teeth against the loss.
+Mass murder and suicide are fighting for the most fearsome honor,
+Revenge and resistance, bound
+To: “He that hath a will to die by himself fears it not from another.
+Envelop me in music. I cannot
+Live without. Of death, same is true. Nothing before a life can act.
+To put in mind the end part. O
+Trite mourning at signal death:
+The recondite. I shall weep, to
+Weep for my share. Coriolanus, armed to the teeth against the loss.
         
-        What world fame saves from the fate of all. Voices, so many kinds
-        Of: lyric’s and the eternal rake.
-        Every day life failed to die, spattered across songs. Nothing before
-        Remains: a rot of the gold-leaf.
-        The fruits in labor, the seed-flush flesh, give up: strawberries labor
-        Seed’s rancor against injustice.
-        People, violence rises first, where cream is the crop of fame. Look:
-        Glories the living, the cream in
-        Judgment, it bares all: songs labor again; whatever, can you bear it.
+What world fame saves from the fate of all. Voices, so many kinds
+Of: lyric’s and the eternal rake.
+Every day life failed to die, spattered across songs. Nothing before
+Remains: a rot of the gold-leaf.
+The fruits in labor, the seed-flush flesh, give up: strawberries labor
+Seed’s rancor against injustice.
+People, violence rises first, where cream is the crop of fame. Look:
+Glories the living, the cream in
+Judgment, it bares all: songs labor again; whatever, can you bear it.
         
-        The blue fall played the acedia part; I never finished anything once.
-        It was a cliche to call first love
-        Brutal, but that’s how I treated you; like a cop I did not know I was.
-        A sentiment allowed, my view
-        Through the scope, all the love I felt for you ran to hate, `}
+The blue fall played the acedia part; I never finished anything once.
+It was a cliche to call first love
+Brutal, but that’s how I treated you; like a cop I did not know I was.
+A sentiment allowed, my view
+Through the scope, all the love I felt for you ran to hate, `}
         <i>hainamour</i>
-        {`.
-        All pain is absent reciprocities.
-        The songs of war know it is true, whither the deaths of the civilians.
-        I wanted to make you feel that.
-        Likewise all the hate I felt for you ran to love, coward ambivalence.
+{`.
+All pain is absent reciprocities.
+The songs of war know it is true, whither the deaths of the civilians.
+I wanted to make you feel that.
+Likewise all the hate I felt for you ran to love, coward ambivalence.
         
-        What is violence. What is youth. What is the mass killing contagion.
-        I am terminally yours. Fires. Tri-corners of blood. Meat falls
-        Off your bone. What kind of boots. Was it live. Was it happening now. 
-        More had enough testingness and influence,
-        Torture and Utopia. More powdered his own face, tied a tart
-        Bow. More himself coarsened his hair-shirt.
-        Why do you remember lyrics in the middle of all-out Pandemonium, 
-        Pandemonium? Why do you repeat a word to me as a sweetness
-        Although words have no sweetness? I just want you to come with me.`}
+What is violence. What is youth. What is the mass killing contagion.
+I am terminally yours. Fires. Tri-corners of blood. Meat falls
+Off your bone. What kind of boots. Was it live. Was it happening now. 
+More had enough testingness and influence,
+Torture and Utopia. More powdered his own face, tied a tart
+Bow. More himself coarsened his hair-shirt.
+Why do you remember lyrics in the middle of all-out Pandemonium, 
+Pandemonium? Why do you repeat a word to me as a sweetness
+Although words have no sweetness? I just want you to come with me.`}
       </pre>
       <br />
       <br />
