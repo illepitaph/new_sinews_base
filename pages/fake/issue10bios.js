@@ -91,9 +91,16 @@ export default function Issue10Bios() {
         <span className={styles.grayInverse}>LIOLA MATTHEIS</span> is a poet and
         theorist based in Berlin. Her poetic practice plays with formal
         constraints and is driven by abstraction. She has recently published
-        poetry with <i>TABLOID Press</i>, <i>Cutt Press</i>, <i>Tagvverk</i>, and <i>Arts of the Working
-        Class</i>, among others. <i>Birth Enthusiastic</i>, a chapbook, is forthcoming
-        with Topos Press in 2027. Liola is invested in the performance of text.
+        poetry with <i>TABLOID Press</i>, <i>Cutt Press</i>, <i>Tagvverk</i>,
+        and <i>Arts of the Working Class</i>, among others.{" "}
+        <i>Birth Enthusiastic</i>, a chapbook, is forthcoming with Topos Press
+        in 2027. Liola is invested in the performance of text.
+        <br />
+        <br />
+        <br />
+        <span className={styles.grayInverse}>ZACHARY GARY</span> is a writer
+        from Southern Nevada with work in <i>Conjunctions</i>, <i>ergot</i>.,
+        and <i>new_sinews</i>.
         <br />
         <br />
         <br />
@@ -106,13 +113,14 @@ export default function Issue10Bios() {
         <br />
         <br />
         <br />
-        <span className={styles.grayInverse}>ALEX TRETBAR</span> is the author 
-        of <i>Junco</i> (Cloak, forthcoming), <i>9_Simplex</i> (new_sinews, forthcoming), the
-        novella-poem <i>Dogsmind</i> (Dead Mall Press, 2026), and three chapbooks. Alongside 
-        students, alumni, and faculty from the University of Missouri-Kansas City, he teaches
-        creative writing at Chillicothe Correctional Center, a women’s prison in Missouri. Based
-        in the Chicago area, he is currently at work on a novel and a book-length essay 
-        about Brownian motion.
+        <span className={styles.grayInverse}>ALEX TRETBAR</span> is the author
+        of <i>Junco</i> (Cloak, forthcoming), <i>9_Simplex</i> (new_sinews,
+        forthcoming), the novella-poem <i>Dogsmind</i> (Dead Mall Press, 2026),
+        and three chapbooks. Alongside students, alumni, and faculty from the
+        University of Missouri-Kansas City, he teaches creative writing at
+        Chillicothe Correctional Center, a women’s prison in Missouri. Based in
+        the Chicago area, he is currently at work on a novel and a book-length
+        essay about Brownian motion.
         <br />
         <br />
         <br />
