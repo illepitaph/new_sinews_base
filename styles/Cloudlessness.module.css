@@ -145,7 +145,7 @@ transform: rotateZ(5deg);
   }
 }
 
-@media (max-width: 933px) and (orientation: landscape) {
+@media (max-width: 957px) and (orientation: landscape) {
   .nameHeight {
     line-height: 15vh;
   }
