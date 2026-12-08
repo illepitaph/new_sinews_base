@@ -11,7 +11,8 @@ Continuous.pieceName =
   "alex_tretbar ~ in the future we will have been — new_sinews";
 Continuous.description =
   "_Alex Tretbar_fiction_IN THE FUTURE WE WILL HAVE BEEN_news_sinews_issue10_";
-Continuous.image = "https://www.newnewsinews.com/images/ContinuousBackground.jpg";
+Continuous.image =
+  "https://www.newnewsinews.com/images/ContinuousBackground.jpg";
 
 export default function Continuous() {
   return (
@@ -235,8 +236,8 @@ export default function Continuous() {
         more complicated, flourish upon flourish of involution. I knew all of
         this, knew that your idea was impossible, groundless, but it still
         scared me. I couldn&rsquo;t bear to look at you when you talked like
-        this. The refrigerator was humming. Just because something&rsquo;s impossible
-        doesn&rsquo;t mean it can&rsquo;t be frightening.
+        this. The refrigerator was humming. Just because something&rsquo;s
+        impossible doesn&rsquo;t mean it can&rsquo;t be frightening.
         <br />
         <br />
         Has anyone ever described a period of your life to you in the second
@@ -255,9 +256,10 @@ export default function Continuous() {
         mismatched oven mitts and moved the pot to a different burner. You
         served me a small bowl of oats but ate your own share directly from the
         pot. We unspokenly put the subject to rest for a while, but I continued
-        to think about the implications. I couldn&rsquo;t tell if the &ldquo;mycelial
-        network&rdquo; was a metaphor you had come up with or if you really did
-        think this device had some kind of fungal component to it.
+        to think about the implications. I couldn&rsquo;t tell if the
+        &ldquo;mycelial network&rdquo; was a metaphor you had come up with or if
+        you really did think this device had some kind of fungal component to
+        it.
         <br />
         <br />
         A maildrone approached out of the offgreen air beyond your now closed
@@ -268,11 +270,11 @@ export default function Continuous() {
         discovered in a bog offplanet.
         <br />
         <br />
-        &ldquo;What is that smell,&rdquo; I asked. It was like an evergreen tree had walked
-        into the center of the breakfast nook and died there. Soon I would be
-        leaving, shortly after asking you, finally, to no avail, whether your
-        theory implied that the future, too, would end. I didn&rsquo;t see you again
-        for eleven years.
+        &ldquo;What is that smell,&rdquo; I asked. It was like an evergreen tree
+        had walked into the center of the breakfast nook and died there. Soon I
+        would be leaving, shortly after asking you, finally, to no avail,
+        whether your theory implied that the future, too, would end. I
+        didn&rsquo;t see you again for eleven years.
         <br />
         <br />
         <p className={styles.sectionBreak}>*</p>
@@ -295,11 +297,11 @@ export default function Continuous() {
         burden.
         <br />
         <br />
-        It seems like everything would become small if you knew everything. It&rsquo;d
-        all get flattened, there being no sense of scale, of relative
+        It seems like everything would become small if you knew everything.
+        It&rsquo;d all get flattened, there being no sense of scale, of relative
         importance, though maybe that is just my own projection, the projection
-        of someone who doesn&rsquo;t know everything, someone who doesn&rsquo;t know much of
-        anything.
+        of someone who doesn&rsquo;t know everything, someone who doesn&rsquo;t
+        know much of anything.
         <br />
         <br />
         When you returned after that first disappearance it was with great
@@ -309,18 +311,20 @@ export default function Continuous() {
         sounding like them too, sea salt in my hair, I could hear it. Traffic
         got bad near the Circuit so I got out and walked the rest of the way.
         People were walking around everywhere with their different clothes and
-        faces. I don&rsquo;t know what I was thinking about but it wasn&rsquo;t you.
+        faces. I don&rsquo;t know what I was thinking about but it wasn&rsquo;t
+        you.
         <br />
         <br />
         Having checked in and ridden the elevator, settled my things and
-        re-dressed, I went outside and was watching the procession from my
+        re-dressed, I went out on the balcony to watch the procession from my
         inverted hammock: the Dentistry Float, the Intelligence Float, the Fish
-        and Wildlife Float. The sun, my god, you should&rsquo;ve seen how it landed on
-        you. I had not been expecting to see your face there, especially from so
-        great a distance. A sphere of picometer-thin crystal encased you where
-        you sat in the open backseat of a shining float. &ldquo;The quality of that
-        air is dolphin-pure,&rdquo; I thought stupidly, tightening the restraints of
-        my hammock. I had been alone a long time.
+        and Wildlife Float. The sun, my god, you should&rsquo;ve seen how it
+        landed on you. I had not been expecting to see your face there,
+        especially from so great a distance. A sphere of picometer-thin crystal
+        encased you where you sat in the open backseat of a shining float.
+        &ldquo;The quality of that air is dolphin-pure,&rdquo; I thought
+        stupidly, tightening the restraints of my hammock. I had been alone a
+        long time.
         <br />
         <br />
         But something was wrong. The floats behind your float were slowing
@@ -330,10 +334,10 @@ export default function Continuous() {
         along the sidewalks grew unruly. You&rsquo;re not supposed to slow these
         things down. I checked my fingerwatch and disengaged the hammock, and in
         the process heard the gunshot. Later you would claim (in a dream) that
-        it wasn&rsquo;t you who&rsquo;d been shot, that you had gotten that scar long ago in
-        an archery duel, and that the gunshot had in fact just been the sound of
-        the engine of the Optics Float backfiring. I didn&rsquo;t believe you but what
-        do I know about dreams.
+        it wasn&rsquo;t you who&rsquo;d been shot, that you had gotten that scar
+        long ago in an archery duel, and that the gunshot had in fact just been
+        the sound of the engine of the Optics Float backfiring. I didn&rsquo;t
+        believe you but what do I know about dreams.
         <br />
         <br />
         In the elevator down I could already hear the silence outside, and I got
@@ -344,15 +348,15 @@ export default function Continuous() {
         afterglow. I followed the sound of the silence past seven you are here
         maps until I reached the parking lot. Outside, millions of people were
         standing still with whiteyellow garlands coming out of their eyes, and
-        the garlands were connected to the garlands of everyone else&rsquo;s eyes.
-        This is a metaphor I came up with some years ago to describe what I
-        actually saw, but it is so fitting an image that that&rsquo;s what I see when
-        I remember the event. In reality the people were just standing around,
-        eyes open, but not quite looking straight ahead. It&rsquo;s like what they
-        teach you in public speaking classes, how they advise nervous students
-        to simulate eye contact by looking just above the eyes of the audience
-        members as you speak to them, so that you aren&rsquo;t actually making direct
-        eye contact. It was like that.
+        the garlands were connected to the garlands of everyone else&rsquo;s
+        eyes. This is a metaphor I came up with some years ago to describe what
+        I actually saw, but it is so fitting an image that that&rsquo;s what I
+        see when I remember the event. In reality the people were just standing
+        around, eyes open, but not quite looking straight ahead. It&rsquo;s like
+        what they teach you in public speaking classes, how they advise nervous
+        students to simulate eye contact by looking just above the eyes of the
+        audience members as you speak to them, so that you aren&rsquo;t actually
+        making direct eye contact. It was like that.
         <br />
         <br />
         <p className={styles.sectionBreak}>*</p>
@@ -362,33 +366,34 @@ export default function Continuous() {
         fingers crossed. I was lying to you. Ha! You know how hard it was,
         after. It took me so long to figure out that the only people left in the
         planet sector were you and me. Sure there were dogs and cacti, and the
-        occasional wild parrot, but it&rsquo;s not the same. I was alone a long time.
+        occasional wild parrot, but it&rsquo;s not the same. I was alone a long
+        time.
         <br />
         <br />
         I found your cartoon footprints everywhere: in the forest, in the trees,
-        on the ceiling. I&rsquo;d blow open safes in abandoned homes and find useless
-        money with your face on every bill. There is a fountain in Delaware that
-        is dedicated to you.
+        on the ceiling. I&rsquo;d blow open safes in abandoned homes and find
+        useless money with your face on every bill. There is a fountain in
+        Delaware that is dedicated to you.
         <br />
         <br />
-        I&rsquo;m sure you knew that I was alive before I figured out that you were
-        alive, and I&rsquo;m sure you were watching me during the canyon years, but I
-        won&rsquo;t go into all that. What did you hope to gain? Why did you flood the
-        channel? I nearly died! You&rsquo;re always doing things I&rsquo;d never dream of
-        doing to another person, let alone me.
+        I&rsquo;m sure you knew that I was alive before I figured out that you
+        were alive, and I&rsquo;m sure you were watching me during the canyon
+        years, but I won&rsquo;t go into all that. What did you hope to gain?
+        Why did you flood the channel? I nearly died! You&rsquo;re always doing
+        things I&rsquo;d never dream of doing to another person, let alone me.
         <br />
         <br />
         In the fens I nearly forgot you. Went there to do just that. The swamp
         bats were great and funny hosts. Sunpaths fell away, the deeper I
         walked. And back in the oily holler where you and I grew up, long before
-        your infamy, I stole a shovel from Frederick&rsquo;s house (his skeleton was
-        leaning into the closet as though he&rsquo;d been reaching for his coat when
-        it happened). 1,016 paces northwest of the lone offwhite fencepost in
-        the backyard, I spiked the earth with the shovel, dug down to our
-        cavehouse. Just how we had left it: plastic lasers and outfits and
-        masks, simulated dinettes and tech shoppes, experimental pornographies.
-        The generator we had buried in the adjacent earth was apparently still
-        functional. Sixteen nightlights greeted me.
+        your infamy, I stole a shovel from Frederick&rsquo;s house (his skeleton
+        was leaning into the closet as though he&rsquo;d been reaching for his
+        coat when it happened). 1,016 paces northwest of the lone offwhite
+        fencepost in the backyard, I spiked the earth with the shovel, dug down
+        to our cavehouse. Just how we had left it: plastic lasers and outfits
+        and masks, simulated dinettes and tech shoppes, experimental
+        pornographies. The generator we had buried in the adjacent earth was
+        apparently still functional. Sixteen nightlights greeted me.
         <br />
         <br />
         Feeling my way down the hall and into the play study, I groped around in
@@ -408,34 +413,35 @@ export default function Continuous() {
         <p className={styles.sectionBreak}>*</p>
         <br />
         <br />
-        This document is accretional. I didn&rsquo;t write it all at one time. When I
-        wrote, &ldquo;Sometimes when I&rsquo;m at work on the assembly line,&rdquo; I couched it
-        in the present tense because that was the present at the time. I think
-        I&rsquo;m allowed to put the document away, pick it up later when needed. I&rsquo;m
-        done looking for you, and never intended to formally deliver this to you
-        anyway. It&rsquo;s more of a bequeathment, should you find me. I have no way
-        of finding you.
+        This document is accretional. I didn&rsquo;t write it all at one time.
+        When I wrote, &ldquo;Sometimes when I&rsquo;m at work on the assembly
+        line,&rdquo; I couched it in the present tense because that was the
+        present at the time. I think I&rsquo;m allowed to put the document away,
+        pick it up later when needed. I&rsquo;m done looking for you, and never
+        intended to formally deliver this to you anyway. It&rsquo;s more of a
+        bequeathment, should you find me. I have no way of finding you.
         <br />
         <br />
         But technically that present, the present in which I worked in a
         factory, had already passed at the time of that writing. When something
         is still in the near past, not yet distant, it&rsquo;s still possible to
-        unconsciously refer to it as though it&rsquo;s still in the present. Like when
-        someone dies, there&rsquo;s always a period of time during which people don&rsquo;t
-        know how to refer to them: &ldquo;Red is one of my closest friends. I mean
-        was. One of my closest friends.&rdquo;
+        unconsciously refer to it as though it&rsquo;s still in the present.
+        Like when someone dies, there&rsquo;s always a period of time during
+        which people don&rsquo;t know how to refer to them: &ldquo;Red is one of
+        my closest friends. I mean was. One of my closest friends.&rdquo;
         <br />
         <br />
-        And isn&rsquo;t it okay, in the context of a diary or a letter, to mess things
-        up sometimes? Continuity&rsquo;s not important to me, though I know it was to
-        you. Is to you. It is important to you.
+        And isn&rsquo;t it okay, in the context of a diary or a letter, to mess
+        things up sometimes? Continuity&rsquo;s not important to me, though I
+        know it was to you. Is to you. It is important to you.
         <br />
         <br />
         But this entry is not meant to represent the actual present, the present
-        of my body, despite my couching it in the present tense. For me it&rsquo;s a
-        means of displacement, teleportation, time travel. And it&rsquo;s a means of
-        altering the record, striking things from it, embellishing or
-        underemphasizing when necessary. Faith is how I know you&rsquo;re still alive.
+        of my body, despite my couching it in the present tense. For me
+        it&rsquo;s a means of displacement, teleportation, time travel. And
+        it&rsquo;s a means of altering the record, striking things from it,
+        embellishing or underemphasizing when necessary. Faith is how I know
+        you&rsquo;re still alive.
         <br />
         <br />
         I stopped taking care of myself a long time ago, when I realized you
@@ -445,8 +451,8 @@ export default function Continuous() {
         sprinted into the green densities of feral cornfields, screaming your
         name and collapsing into tearful laughing. Have you ever reached the end
         of a crying bout and begun to laugh, insanely, marveling at your grief,
-        crying still but now from the third person, pitying yourself? I&rsquo;d go
-        into hi-end tech shoppes, like the old days, and pretend to run
+        crying still but now from the third person, pitying yourself? I&rsquo;d
+        go into hi-end tech shoppes, like the old days, and pretend to run
         distraction for you. I&rsquo;d wear all black like I used to, hood up,
         backpack. The skeletons of the staff and patrons were mostly lying down,
         but some still leaned against desks and displays and registers. I
@@ -472,9 +478,9 @@ export default function Continuous() {
         <br />
         <br />
         Between two and five years ago I walked to the greengold park of our
-        city—the city named after you—to consult my public mailpod. I&rsquo;d finally
-        settled down. Animals had been following me for such a long time, and
-        land formations too. Dusk was turning the oatfields blueblack.
+        city—the city named after you—to consult my public mailpod. I&rsquo;d
+        finally settled down. Animals had been following me for such a long
+        time, and land formations too. Dusk was turning the oatfields blueblack.
         Discovered a letter that I had sent to myself while offplanet, which
         resulted in the letter arriving before I had written it. Opened it. Five
         pianos fell out. My jaw fell open cartoonishly. Dreamed I had a
@@ -484,7 +490,8 @@ export default function Continuous() {
         In the dry courtyards I spoke of lemonade.
         <br />
         <br />
-        &ldquo;You are here,&rdquo; you said, stepping up to the eyewash station.
+        &ldquo;You are here,&rdquo; you said, stepping up to the eyewash
+        station.
         <br />
         <br />
         Rococo was snarling at your ankles, and I rewarded him for that. The
