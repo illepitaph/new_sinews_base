@@ -106,6 +106,16 @@ export default function Issue10Bios() {
         <br />
         <br />
         <br />
+        <span className={styles.grayInverse}>ALEX TRETBAR</span> is the author 
+        of <i>Junco</i> (Cloak, forthcoming), <i>9_Simplex</i> (new_sinews, forthcoming), the
+        novella-poem <i>Dogsmind</i> (Dead Mall Press, 2026), and three chapbooks. Alongside 
+        students, alumni, and faculty from the University of Missouri-Kansas City, he teaches
+        creative writing at Chillicothe Correctional Center, a women’s prison in Missouri. Based
+        in the Chicago area, he is currently at work on a novel and a book-length essay 
+        about Brownian motion.
+        <br />
+        <br />
+        <br />
         <span className={styles.grayInverse}>OLGA MIKOLAIVNA</span> was born in
         Kyiv and lives in Philadelphia. She co-curates <i>peel lit</i> wth Becca
         Rae Rose and teaches at Temple University.
