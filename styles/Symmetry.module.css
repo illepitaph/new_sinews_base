@@ -160,6 +160,7 @@
 
     .titleShadow {
   margin-top:15vh;
+  letter-spacing:-0.1rem;
 }
 
 .alternateTitleColor, .alternateTitleColorUppercase .alternateTitleColorTwo {
