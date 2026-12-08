@@ -19,7 +19,7 @@ export default function Issue10Bios() {
       <span className={styles.topMargin}></span>
       <CenterBlackTitle>new_sinews</CenterBlackTitle>
       <CenterGrayTitle>
-        <span className={styles.magicMint}>issue_ten</span>
+        <span className={styles.magicMint}>issue_ten++</span>
       </CenterGrayTitle>
       <CenterBlackTitle>contributors</CenterBlackTitle>
       <StandardProse>
