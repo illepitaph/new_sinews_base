@@ -164,7 +164,7 @@ transform: rotateZ(5deg);
 @media (max-width: 897px) and (orientation: landscape) {
  
   .titleShadow {
-   font-size:2.3rem;
+   font-size:2.5rem;
   }
   
 }
@@ -178,7 +178,7 @@ transform: rotateZ(5deg);
 @media (max-width: 813px) and (orientation: landscape) {
  
   .titleShadow {
-   font-size:2rem;
+   font-size:2.2rem;
   }
 
   .poem {
@@ -192,7 +192,7 @@ transform: rotateZ(5deg);
 @media (max-width: 761px) and (orientation: landscape) {
  
   .titleShadow {
-   font-size:1.6rem;
+   font-size:2rem;
     }
 
   .poem {
@@ -216,7 +216,7 @@ transform: rotateZ(5deg);
 
 @media (max-width: 541px) and (orientation: portrait) {
   .titleShadow {
-    font-size: 1.9rem;
+    font-size: 2.4rem;
     line-height: 3rem;
   }
 
@@ -239,7 +239,7 @@ transform: rotateZ(5deg);
 
 @media (max-width: 403px) and (orientation: portrait) {
   .titleShadow {
-    font-size: 1.7rem;
+    font-size: 2.2rem;
   }
 
   .poemTitle {
@@ -255,7 +255,7 @@ transform: rotateZ(5deg);
 @media (max-width: 361px) and (orientation: portrait) {
 
   .titleShadow {
-    font-size: 1.5rem;
+    font-size: 2rem;
   }
 
   .poemTitle {
