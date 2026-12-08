@@ -170,6 +170,10 @@
   font-size:5.1rem;
 }
 
+.nameSpacing {
+  letter-spacing: -0.4rem;
+}
+
 }
 
 @media (max-width: 361px) and (orientation: portrait) {
@@ -177,12 +181,6 @@
 .specialCursive {
     font-size:5rem;
 }
-
-.nameSpacing {
-  letter-spacing: -0.4rem;
-}
-
-
 
 }
 
