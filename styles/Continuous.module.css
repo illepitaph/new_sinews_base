@@ -95,6 +95,21 @@
   font-style: italic;
 }
 
+@media (max-width: 969px) and (orientation: landscape) {
+  .titleShadow,
+    .inverseShadow,
+    .inverseShadowAlternate,
+    .blueAlternate,
+    .blueAlternateTwo {
+      font-size: 2.3rem;
+    }
+
+    .titleGroup {
+      display:inline-block;
+      margin-top:15vh;
+    }
+}
+
 @media (max-width: 781px) and (orientation: landscape) {
   .titleShadow,
     .inverseShadow,

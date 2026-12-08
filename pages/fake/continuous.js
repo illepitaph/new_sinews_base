@@ -23,6 +23,7 @@ export default function Continuous() {
       <br />
       <br />
       <LeftBlackTitle>
+        <span className={styles.titleGroup}>
         <span className={styles.titleShadow}>i </span>
         <span className={styles.specialCursive}> n </span>
         <br />
@@ -42,6 +43,7 @@ export default function Continuous() {
         <span className={styles.specialCursive}> r </span>
         <span className={styles.blueAlternate}>
           <i> e</i>{" "}
+        </span>
         </span>
       </LeftBlackTitle>
       <br />
