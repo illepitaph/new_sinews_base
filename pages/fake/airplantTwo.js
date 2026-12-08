@@ -240,7 +240,7 @@ export default function AirplantTwo() {
           <br />
           <br />
           <br />
-          <br /> Using the numerical values of factors such as humidity ++ the sun’s ++ earth’s magnetic fields ++ air pressure ++ UV index, air plant navigates a path through a matrix of word-parts, coagulating into a coiled line of poetry.
+          <br /> Using the numerical values of factors such as humidity ++ the sun’s ++ earth’s magnetic fields ++ air pressure ++ UV index, airplant navigates a path through a matrix of word-parts, coagulating into a coiled line of poetry.
 
           <br />
           <br />
