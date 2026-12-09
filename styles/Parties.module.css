@@ -110,7 +110,7 @@
     letter-spacing:0.3rem;
 }
 
-@media (max-width: 957px) and (orientation: landscape) {
+@media (max-width: 969px) and (orientation: landscape) {
 
 .titleShadow {
   letter-spacing: 0.3rem;
