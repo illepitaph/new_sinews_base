@@ -865,7 +865,7 @@
   }
 }
 
-@media (max-width: 957px) and (orientation: landscape) {
+@media (max-width: 969px) and (orientation: landscape) {
   .iconImage {
     width: 55vw;
     height: 55vh;
