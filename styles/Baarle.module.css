@@ -8,7 +8,7 @@
   white-space: pre-line;
 }
 
-.titleTwo{
+.titleTwo {
   font-family: "ubuntu", monospace;
   font-size: 3.4rem;
   font-weight:700;
@@ -84,7 +84,12 @@
 
   .titleTwo {
     font-size: 1.2rem;
+    text-shadow: 1px 1px black, 2px 2px white, 3px 3px black;
   }
+
+  .uppercaseL {
+  text-shadow: 1px 1px white, 2px 2px black, 3px 3px white, 4px 4px black;
+}
 
   .poem {
     margin-left:0.2vw;
