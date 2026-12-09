@@ -81,7 +81,7 @@ export default function Endless() {
           ... z <span className={styles.uppercase}>a</span>ch
           <span className={styles.uppercase}>a</span>ry ...
           <br />
-          ... g<span className={styles.uppercase}>a</span>r
+          ... g<span className={styles.uppercase}> a</span>r
           <span className={styles.uppercase}>y</span> ...
         </span>
       </RightBlackTitle>
