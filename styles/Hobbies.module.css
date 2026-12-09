@@ -217,15 +217,15 @@
   .poem {
     font-size: 0.65rem;
   }
+
+   .poemSpecial {
+    font-size: 0.5rem;
+  }
 }
 
 @media (max-width: 375px) and (orientation: portrait) {
   .poem {
     font-size: 0.55rem;
-  }
-
-  .poemSpecial {
-    font-size: 0.5rem;
   }
 
   .poemTitle,
