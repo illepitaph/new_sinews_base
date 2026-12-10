@@ -522,6 +522,13 @@ text-shadow:
   .poemFive {
     font-size: 1.4rem;
   }
+
+    .poemLink {
+   text-shadow:
+    1px 1px black,
+    2px 2px #00ffff,
+    3px 3px black;
+  }
 }
 
 @media (max-width: 375px) and (orientation: portrait) {
@@ -531,12 +538,5 @@ text-shadow:
   .poemFour,
   .poemFive {
     font-size: 1.23rem;
-  }
-
-  .poemLink {
-   text-shadow:
-    1px 1px black,
-    2px 2px #00ffff,
-    3px 3px black;
   }
 }
