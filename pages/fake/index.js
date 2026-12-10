@@ -61,7 +61,7 @@ export default function Issue10() {
         </div>
         <div className={styles.boxTwelve}>
           <Link href="/fake/jianghu" passHref>
-            alvin lu_jianghu
+            alvin lu_ji&#x101;ngh&uacute;
           </Link>
         </div>
         <div className={styles.boxThirteen}>
