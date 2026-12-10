@@ -56,7 +56,7 @@ export default function Issue10() {
         </div>
         <div className={styles.boxEleven}>
           <Link href="/fake/old" passHref>
-            brendan white_search for your name
+            brendan white_every moment melts
           </Link>
         </div>
         <div className={styles.boxTwelve}>

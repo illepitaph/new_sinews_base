@@ -5,9 +5,9 @@ import LeftBlackTitle from "../../components/leftBlackTitle.js";
 import Footer from "../../components/footer.js";
 import styles from "../../styles/Old.module.css";
 Old.title =
-  "brendan white ~ search for your name ++ for its own nourishment ++ — new_sinews";
+  "brendan white ~ every moment melts ++ for its own nourishment ++ — new_sinews";
 Old.pieceName =
-  "brendan white ~ search for your name ++ for its own nourishment ++ — new_sinews";
+  "brendan white ~ every moment melts ++ for its own nourishment ++ — new_sinews";
 Old.description = "_Brendan White_poetry_5 POEMS_issue10_";
 Old.image = "https://www.newnewsinews.com/images/OldBackground.jpg";
 
