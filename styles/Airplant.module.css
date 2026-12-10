@@ -504,6 +504,14 @@ text-shadow:
   .skew {
     transform: skew(0deg, -0.4deg);
   }
+
+  .orientationText {
+    font-size:2rem;
+  }
+
+  .poemLink {
+    font-size:2.2rem;
+  }
 }
 
 @media (max-width: 415px) and (orientation: portrait) {
