@@ -53,64 +53,67 @@
 
 .hexagon {
   width: 50vw; /* adjust to control the size  */
-  aspect-ratio: 1/cos(70deg);
-  clip-path: polygon(50% -50%,100% 50%,50% 150%,0 50% );
+  aspect-ratio: 1 / cos(70deg);
+  clip-path: polygon(50% -50%, 100% 50%, 50% 150%, 0 50%);
   background: #aaf0d1;
-   animation: pulse 1s linear infinite; 
+  animation: pulse 1s linear infinite;
 }
 
 .hexagonTwo {
   width: 50vw; /* adjust to control the size  */
-  aspect-ratio: 4/cos(70deg);
-  clip-path: polygon(50% -50%,100% 50%,70% 150%,0 50%);
-  background: #aaf0d1;
-  animation: pulse 1s linear infinite; 
-  margin-left:40vw;
+  aspect-ratio: 4 / cos(70deg);
+  clip-path: polygon(50% -50%, 100% 50%, 70% 150%, 0 50%);
+  background: #00ffff;
+  animation: pulse 1s linear infinite;
+  margin-left: 40vw;
 }
 
 .hexagonThree {
   width: 50vw; /* adjust to control the size  */
-  aspect-ratio: 1/cos(70deg);
-  clip-path: polygon(0% -50%,100% 50%,150% 150%,0 50%);
+  aspect-ratio: 1 / cos(70deg);
+  clip-path: polygon(0% -50%, 100% 50%, 150% 150%, 0 50%);
   background: #aaf0d1;
-  animation: pulse 1s linear infinite; 
+  animation: pulse 1s linear infinite;
 }
 
 .hexagonFour {
   width: 50vw; /* adjust to control the size  */
-  aspect-ratio: 1/cos(10deg);
-  clip-path: polygon(50% -50%,100% 50%,70% 150%,0 50%);
-  background: #aaf0d1;
-  animation: pulse 1s ease-in-out infinite; 
-    margin-left:40vw
+  aspect-ratio: 1 / cos(10deg);
+  clip-path: polygon(50% -50%, 100% 50%, 70% 150%, 0 50%);
+  background: #00ffff;
+  animation: pulse 1s ease-in-out infinite;
+  margin-left: 40vw;
 }
 
 .hexagonFive {
-  width: 50vw; 
-  margin-left:10vw;
-  aspect-ratio: 3/cos(10deg);
-  clip-path: polygon(5% -150%,50% 100%,10% 150%,0 150%);
+  width: 50vw;
+  margin-left: 10vw;
+  aspect-ratio: 3 / cos(10deg);
+  clip-path: polygon(5% -150%, 50% 100%, 10% 150%, 0 150%);
   background: #aaf0d1;
-  animation: pulse 1s linear infinite; 
+  animation: pulse 1s linear infinite;
 }
 
 .introText {
   margin: 0 8vw auto;
   font-size: 3.2rem;
   font-family: "base-9-sans", sans-serif;
-  color: #aaf0d1;
-  text-shadow:
+  color: white;
+text-shadow:
+    1px 1px black,
+    2px 2px white,
+    3px 3px #aaf0d1,
     4px 4px black,
     5px 5px white,
-    6px 6px 15px black;
-  opacity: 0.6;
+    6px 6px #aaf0d1,
+    4px 4px 22px black;
   text-transform: uppercase;
 }
 
 .click {
-  font-size: 5.1rem;
+  font-size: 4.1rem;
   font-family: "base-9-sans", sans-serif;
-  color: white;
+  color: #00ffff;
   text-shadow:
     1px 1px black,
     2px 2px white,
@@ -122,7 +125,12 @@
     15px 15px 15px black;
   text-transform: uppercase;
   font-style: italic;
-  margin:0 5vw;
+  margin: 0 5vw;
+   transition:opacity 0.2s ease-in-out;
+}
+
+.click:hover {
+  opacity:0.1;
 }
 
 .mintAlternate {
@@ -175,44 +183,59 @@
 
 .poemTitle {
   max-width: 99vw;
-  font-size: 3rem;
-  font-family: "base-9-sans", sans-serif;
-  color: white;
+  font-size: 3.2rem;
+  letter-spacing:0.3rem;
+  font-family: "lores-15-bold-alt-oakland";
+  color: #00ffff;
   text-shadow:
-    4px 4px black,
-    5px 5px #aaf0d1,
-    6px 6px 15px black;
-  text-transform: lowercase;
-  text-align:center;
+    1px 1px white,
+    2px 2px black;
+  text-transform: uppercase;
+  font-style: italic;
+  text-align: center;
 }
 
 .orientationText {
   max-width: 99vw;
   font-size: 3rem;
-  font-family: "base-9-sans", sans-serif;
+  font-family:"lores-9-plus-wide";  
   color: black;
   text-shadow:
-    4px 4px white,
-    5px 5px #aaf0d1,
-    6px 6px 15px black;
-  text-transform: lowercase;
-  text-align:center;
+    1px 1px snow,
+    2px 2px #00ffff,
+    3px 3px black,
+    4px 4px snow,
+    5px 5px #00ffff,
+    6px 6px black,
+    8px 8px #00ffff,
+    11px 11px white,
+    14px 14px 19px gainsboro;
+
+  text-transform: uppercase;
+  text-align: center;
 }
 
 .poemLink {
+  display:inline-block;
   font-size: 3rem;
-  font-family: "base-9-sans", sans-serif;
-  color: white;
+  font-family:"lores-9-plus-wide";  
+  color:snow;
   text-shadow:
-    4px 4px black,
-    5px 5px #aaf0d1,
-    6px 6px 15px black;
-  text-transform: lowercase;
-  transition: 1.4s ease opacity;
+    2px 2px black,
+    4px 4px #00ffff,
+    6px 6px black,
+    8px 8px white,
+    10px 10px #00ffff;
+  letter-spacing: -0.3rem;
+  text-transform: uppercase;
+  opacity:0.8;
+  animation: pulse 3s linear infinite;
+  transition: letter-spacing 4s ease-in-out;
 }
 
 .poemLink:hover {
-  opacity:0.1;
+  letter-spacing:0.3rem;
+  opacity:0.4;
 }
 
 .poemOne {
@@ -230,13 +253,17 @@
   letter-spacing: -0.02rem;
   line-height: 1.3em;
   text-align: center;
-  color:white;
-  text-shadow: 2px 2px black, 3px 3px #aaf0d1, 4px 4px white, 6px 6px 16px black;
+  color: white;
+  text-shadow:
+    2px 2px black,
+    3px 3px #aaf0d1,
+    4px 4px white,
+    6px 6px 16px black;
 }
 
 .poemBox {
-  max-width:95vw;
-  animation: pulse 4s linear infinite; 
+  max-width: 95vw;
+  animation: pulse 4s linear infinite;
 }
 
 .poemTwo {
@@ -253,8 +280,12 @@
   letter-spacing: -0.02rem;
   line-height: 1.3em;
   text-align: center;
-  color:white;
-  text-shadow: 2px 2px black, 3px 3px #aaf0d1, 4px 4px white, 6px 6px 16px black;
+  color: white;
+  text-shadow:
+    2px 2px black,
+    3px 3px #aaf0d1,
+    4px 4px white,
+    6px 6px 16px black;
 }
 
 .poemThree {
@@ -272,8 +303,12 @@
   letter-spacing: -0.02rem;
   line-height: 1.3em;
   text-align: center;
-  color:white;
-  text-shadow: 2px 2px black, 3px 3px #aaf0d1, 4px 4px white, 6px 6px 16px black;
+  color: white;
+  text-shadow:
+    2px 2px black,
+    3px 3px #aaf0d1,
+    4px 4px white,
+    6px 6px 16px black;
 }
 
 .poemFour {
@@ -291,8 +326,12 @@
   letter-spacing: -0.02rem;
   line-height: 1.3em;
   text-align: center;
- color:white;
-  text-shadow: 2px 2px black, 3px 3px #aaf0d1, 4px 4px white, 6px 6px 16px black;
+  color: white;
+  text-shadow:
+    2px 2px black,
+    3px 3px #aaf0d1,
+    4px 4px white,
+    6px 6px 16px black;
 }
 
 .poemFive {
@@ -309,8 +348,12 @@
   letter-spacing: -0.02rem;
   line-height: 1.3em;
   text-align: center;
-  color:white;
-  text-shadow: 2px 2px black, 3px 3px #aaf0d1, 4px 4px white, 6px 6px 16px black;
+  color: white;
+  text-shadow:
+    2px 2px black,
+    3px 3px #aaf0d1,
+    4px 4px white,
+    6px 6px 16px black;
 }
 
 .authorName {
@@ -333,84 +376,97 @@
 }
 
 @media (width: 1024px) and (height: 768px) {
-  .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+  .poemOne,
+  .poemTwo,
+  .poemThree,
+  .poemFour,
+  .poemFive {
     font-size: 3rem;
   }
 }
 
 @media (max-width: 961px) and (orientation: portrait) {
-   .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+  .poemOne,
+  .poemTwo,
+  .poemThree,
+  .poemFour,
+  .poemFive {
     font-size: 2.8rem;
   }
 
   .pushLeft {
-  margin-right: 5vw;
-}
+    margin-right: 5vw;
+  }
 
-.pushRight {
-  display: inline-block;
-  margin-left: 1vw;
-}
+  .pushRight {
+    display: inline-block;
+    margin-left: 1vw;
+  }
 }
 
 @media (max-width: 933px) and (orientation: landscape) {
-   .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+  .poemOne,
+  .poemTwo,
+  .poemThree,
+  .poemFour,
+  .poemFive {
     font-size: 2.3rem;
   }
 
   .introText {
-    font-size:2rem;
+    font-size: 2rem;
     text-shadow:
-    2px 2px black,
-    3px 3px white,
-    4px 4px 10px black;
-    opacity:0.7;
+      2px 2px black,
+      3px 3px white,
+      4px 4px 10px black;
+    opacity: 0.7;
   }
 
   .click {
-    font-size:2rem;
+    font-size: 2rem;
   }
 }
 
 @media (max-width: 802px) and (orientation: portrait) {
-  .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+  .poemOne,
+  .poemTwo,
+  .poemThree,
+  .poemFour,
+  .poemFive {
     font-size: 2.4rem;
   }
 
-   .authorName {
-    font-size:4.1rem;
+  .authorName {
+    font-size: 4.1rem;
   }
 
-    .ellipses {
+  .ellipses {
     letter-spacing: 0.3rem;
   }
 
-    .click {
-    font-size:2rem;
+  .click {
+    font-size: 2rem;
   }
 }
 
 @media (max-width: 761px) and (orientation: landscape) {
-
   .authorName {
-    font-size:3.5rem;
+    font-size: 3.5rem;
   }
 
- .ellipses {
-  letter-spacing: 0.2rem;
- }  
+  .ellipses {
+    letter-spacing: 0.2rem;
+  }
 }
 
 @media (max-width: 667px) and (orientation: landscape) {
-
   .authorName {
-    font-size:3.2rem;
+    font-size: 3.2rem;
   }
 
- .ellipses {
-  letter-spacing: 0.1rem;
- }  
-
+  .ellipses {
+    letter-spacing: 0.1rem;
+  }
 
   .skew {
     transform: skew(0deg, -0.4deg);
@@ -418,26 +474,30 @@
 }
 
 @media (max-width: 541px) and (orientation: portrait) {
-
   .titleShadow {
-    font-size:4rem;
+    font-size: 4rem;
   }
 
-  .authorName, .inverseShadow {
-    font-size:3.5rem;
+  .authorName,
+  .inverseShadow {
+    font-size: 3.5rem;
     letter-spacing: 0.1rem;
   }
 
   .introText {
-    font-size:2rem;
+    font-size: 2rem;
     text-shadow:
-    2px 2px black,
-    3px 3px white,
-    4px 4px 10px black;
-    opacity:0.7;
+      2px 2px black,
+      3px 3px white,
+      4px 4px 10px black;
+    opacity: 0.7;
   }
 
-  .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+  .poemOne,
+  .poemTwo,
+  .poemThree,
+  .poemFour,
+  .poemFive {
     font-size: 1.6rem;
   }
 
@@ -447,14 +507,21 @@
 }
 
 @media (max-width: 415px) and (orientation: portrait) {
-  .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+  .poemOne,
+  .poemTwo,
+  .poemThree,
+  .poemFour,
+  .poemFive {
     font-size: 1.4rem;
   }
 }
 
 @media (max-width: 375px) and (orientation: portrait) {
-
-   .poemOne, .poemTwo, .poemThree, .poemFour, .poemFive {
+  .poemOne,
+  .poemTwo,
+  .poemThree,
+  .poemFour,
+  .poemFive {
     font-size: 1.23rem;
   }
 }

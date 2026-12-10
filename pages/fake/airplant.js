@@ -273,6 +273,9 @@ export default function Airplant() {
         <br />
         <br />
         <br />
+        <br />
+        <br />
+        <br />
         {times && (
           <h3 className={styles.poemTitle} suppressHydrationWarning>
             {times.currentTime.toDateString()};{" "}
@@ -285,18 +288,18 @@ export default function Airplant() {
         <br />
         <br />
         <br />
-            <br />
+        <br />
         <br />
         <br />
         <h3 className={styles.orientationText}>
           {" "}
-          er ... wait wait what on earth is this ??
+          er ... wait wait wtf is this ??
           <br />
           <br />
           click{" "}
           <span className={styles.poemLink}>
             <Link href="/fake/airplantTwo" passHref>
-              here
+              &gt;&gt;&gt;here&lt;&lt;&lt;
             </Link>
           </span>{" "}
           to find out{" "}
