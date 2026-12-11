@@ -526,13 +526,13 @@ text-shadow:
   }
 }
 
-@media (max-width: 415px) and (orientation: portrait) {
+@media (max-width: 431px) and (orientation: portrait) {
   .poemOne,
   .poemTwo,
   .poemThree,
   .poemFour,
   .poemFive {
-    font-size: 1.4rem;
+    font-size: 1.3rem;
   }
 
     .poemLink {
@@ -541,6 +541,10 @@ text-shadow:
     2px 2px #00ffff,
     3px 3px black;
   }
+
+    .authorName {
+      font-size:3rem;
+    }
 }
 
 @media (max-width: 375px) and (orientation: portrait) {
