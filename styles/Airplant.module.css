@@ -405,6 +405,11 @@ text-shadow:
 }
 
 @media (max-width: 957px) and (orientation: landscape) {
+
+   .titleShadow {
+    font-size: 5.6rem;
+  }
+
   .poemOne,
   .poemTwo,
   .poemThree,
@@ -424,6 +429,13 @@ text-shadow:
 
   .click {
     font-size: 2rem;
+  }
+}
+
+@media (max-width: 925px) and (orientation: landscape) {
+
+  .skew {
+    transform: skew(0deg, -0.4deg);
   }
 }
 
