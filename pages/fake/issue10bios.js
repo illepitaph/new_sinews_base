@@ -136,6 +136,26 @@ export default function Issue10Bios() {
         <br />
         <br />
         <br />
+        <span className={styles.grayInverse}>BRANDAN GRIFFIN</span> is the
+        author of <i>Mario Piano</i> (New Material Books, 2026),{" "}
+        <i>Four Concretures </i>
+        (Theaphora, 2024), and <i>Impastoral</i> (Omnidawn, 2022). He lives in Kansas
+        City, where he teaches, writes about art, and co-runs the bookstore /
+        publishing project New Material Books with his wife, Hannah. Other
+        projects can be found
+        <a
+          className={styles.biosExternalLink}
+          target="_blank"
+          rel="noreferrer"
+          href="https://brandangriffin.com/"
+        >
+          {" "}
+          here
+        </a>
+        .
+        <br />
+        <br />
+        <br />
         <span className={styles.grayInverse}>MIKE CORRAO</span> is a writer and
         book designer. He&#8217;s the author of a dozen books including{" "}
         <i>Gut Text</i>, <i>Rituals Performed in the Absence of Ganymede</i>,
