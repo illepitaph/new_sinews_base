@@ -385,7 +385,7 @@ text-shadow:
   }
 }
 
-@media (max-width: 961px) and (orientation: portrait) {
+@media (max-width: 998px) and (orientation: portrait) {
   .poemOne,
   .poemTwo,
   .poemThree,
@@ -404,7 +404,7 @@ text-shadow:
   }
 }
 
-@media (max-width: 933px) and (orientation: landscape) {
+@media (max-width: 957px) and (orientation: landscape) {
   .poemOne,
   .poemTwo,
   .poemThree,
