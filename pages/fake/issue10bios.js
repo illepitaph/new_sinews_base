@@ -8,7 +8,7 @@ import styles from "../../styles/Bios.module.css";
 Issue10Bios.title = "issue10_bios — new_sinews";
 Issue10Bios.pieceName = "issue10_bios — new_sinews";
 Issue10Bios.description = "_contributor bios_new sinews_issue10_";
-Issue10Bios.image = "https://www.newnewsinews.com/images/Issue9CoverMeta.jpg";
+Issue10Bios.image = "https://www.newnewsinews.com/images/Issue10CoverMeta.jpg";
 
 export default function Issue10Bios() {
   return (

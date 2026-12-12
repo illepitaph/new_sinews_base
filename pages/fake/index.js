@@ -5,7 +5,7 @@ Issue10.title = "new_sinews issue10";
 Issue10.pieceName = "new_sinews issue10";
 Issue10.description =
   "_newsinews issue8_Andrea Harper+Yongyu Chen+Cary Stough+Logan Fry+Abigail Denton+Valerie Hsiung+Alvin Lu+Elise Houcek+Gabriel Palacios+Israel Bonilla";
-Issue10.image = "https://www.newnewsinews.com/images/Issue8CoverMeta.jpg";
+Issue10.image = "https://www.newnewsinews.com/images/Issue10CoverMeta.jpg";
 
 export default function Issue10() {
   return (
