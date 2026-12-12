@@ -436,7 +436,7 @@ text-shadow:
     opacity: 0.7;
   }
 
-  .click {
+  .click, .moss {
     font-size: 2rem;
   }
 }
@@ -526,7 +526,7 @@ text-shadow:
     font-size:2.2rem;
   }
 
-  .click {
+  .click, .moss {
     font-size:2rem;
   }
 }
