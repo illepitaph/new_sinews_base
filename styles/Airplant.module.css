@@ -402,6 +402,10 @@ text-shadow:
     display: inline-block;
     margin-left: 1vw;
   }
+
+   .skew {
+    transform: skew(0deg, -0.4deg);
+  }
 }
 
 @media (max-width: 957px) and (orientation: landscape) {
@@ -455,10 +459,6 @@ text-shadow:
   .ellipses {
     letter-spacing: 0.3rem;
   }
-
-  .click {
-    font-size: 2rem;
-  }
 }
 
 @media (max-width: 761px) and (orientation: landscape) {
@@ -511,10 +511,6 @@ text-shadow:
   .poemFour,
   .poemFive {
     font-size: 1.6rem;
-  }
-
-  .skew {
-    transform: skew(0deg, -0.4deg);
   }
 
   .orientationText {
