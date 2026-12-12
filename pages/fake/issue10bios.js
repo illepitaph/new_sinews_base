@@ -139,10 +139,10 @@ export default function Issue10Bios() {
         <span className={styles.grayInverse}>BRANDAN GRIFFIN</span> is the
         author of <i>Mario Piano</i> (New Material Books, 2026),{" "}
         <i>Four Concretures </i>
-        (Theaphora, 2024), and <i>Impastoral</i> (Omnidawn, 2022). He lives in Kansas
-        City, where he teaches, writes about art, and co-runs the bookstore /
-        publishing project New Material Books with his wife, Hannah. Other
-        projects can be found
+        (Theaphora, 2024), and <i>Impastoral</i> (Omnidawn, 2022). He lives in
+        Kansas City, where he teaches, writes about art, and co-runs the
+        bookstore / publishing project New Material Books with his wife, Hannah.
+        Other projects can be found
         <a
           className={styles.biosExternalLink}
           target="_blank"
@@ -162,6 +162,25 @@ export default function Issue10Bios() {
         and <i>Surface Studies</i>. As an editor, he runs the small press CLOAK,
         where he publishes unconventional poetry and prose. His latest book,{" "}
         <i>Being Towards Death</i>, is out now with Crop Circle Press.
+        <br />
+        <br />
+        <br />
+        <span className={styles.grayInverse}>GENTA NISHKU</span> is a writer,
+        translator and researcher living in New York City. Her work has appeared
+        in places like <i>Turkoslavia</i>, <i>The Kenyon Review</i>,{" "}
+        <i>Bennington Review</i>,<i>Washington Square Review</i>,{" "}
+        <i>Minor Lierature[s]</i>, and <i>new_sinews</i>, among others. Find her
+        at
+        <a
+          className={styles.biosExternalLink}
+          target="_blank"
+          rel="noreferrer"
+          href="https://www.gentanishku.com/"
+        >
+          {" "}
+          www.gentanishku.com
+        </a>
+        .
         <br />
         <br />
         <br />
