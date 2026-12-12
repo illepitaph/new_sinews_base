@@ -307,7 +307,8 @@ export default function AirplantTwo() {
           <br />
           <br />
           <br />
-          (endless props to new_sinews consigliere Sam Moss for helping program this piece)
+          
+          (endless props 2 new_sinews consigliere  <span className={styles.moss}>Sam Moss </span> 4 helping 2 program this piece:))
           <br />
           <br />
           <br />

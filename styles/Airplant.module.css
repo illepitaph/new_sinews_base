@@ -369,6 +369,11 @@ text-shadow:
   letter-spacing: 1.8rem;
 }
 
+.moss {
+  font-size:3rem;
+  color:#00ffff;
+}
+
 @media (width: 1280px) and (height: 800px) {
   .ellipses {
     letter-spacing: 0.3rem;
