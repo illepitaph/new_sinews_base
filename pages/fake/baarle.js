@@ -605,7 +605,7 @@ export default function Baarle() {
         “Ah. Go figure.”
         <br />
         <br />
-        The walls had come up – appeared, if we really wanted to be technical
+        The walls had come up—appeared, if we really wanted to be technical
         about it—on top of all the small and winding borders between the two
         Baarles. But not always <i>exactly</i> where the borders stood. In some
         cases, the wall had respected the shape of houses and dwellings that
