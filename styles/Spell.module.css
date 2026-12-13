@@ -384,9 +384,7 @@
 @media (max-width: 668px) and (orientation: landscape) {
 
   .poem {
-    font-size: 0.9rem;
-    white-space: pre-line;
-  }
+    font-size: 0.8rem;  }
 }
 
 @media (max-width: 541px) and (orientation: portrait) {
@@ -412,6 +410,10 @@
     font-size: 0.9rem;
   }
 
+  .specialSize {
+    font-size:0.62rem;
+  }
+
    .proseBox {
     max-width: 90vw;
     font-size: 0.9rem;
@@ -431,7 +433,7 @@
   }
 }
 
-@media (max-width: 376px) and (orientation: portrait) {
+@media (max-width: 441px) and (orientation: portrait) {
 
 
   .poemTitle {
@@ -440,6 +442,26 @@
 
   .poemBox {
     margin-left: 0.1rem;
+  }
+
+    .specialSize {
+    font-size:0.57rem;
+  }
+}
+
+@media (max-width: 415px) and (orientation: portrait) {
+
+    .specialSize {
+    font-size:0.51rem;
+  }
+}
+
+
+@media (max-width: 394px) and (orientation: portrait) {
+
+
+.specialSize {
+    font-size:0.5rem;
   }
 }
 

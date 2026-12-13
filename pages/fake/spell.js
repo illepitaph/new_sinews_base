@@ -223,7 +223,9 @@ All he could do was blow her nose`}
       <br />
       <br />
 
-      <h3 className={styles.poemTitle}>[<span className={styles.fadeLower}>from</span> At The End of A Form]</h3>
+      <h3 className={styles.poemTitle}>
+        [<span className={styles.fadeLower}>from</span> At The End of A Form]
+      </h3>
       <br />
       <br />
       <br />
@@ -236,8 +238,9 @@ All he could do was blow her nose`}
       <br />
       <div className={styles.poemBox}>
         <pre className={styles.poem}>
-          <br />
-          {`At the end of a form       a gift keeps on giving              the task keeps on taking	
+          <span className={styles.specialSize}>
+            <br />
+            {`At the end of a form       a gift keeps on giving              the task keeps on taking	
               the shake keeps on shaking         timing keeps on timing            rhyming 
 keeps on vibing              mining keeps the mine in	        forming by forming in		         
               shining keeps on dashing            the show keeps on showing        slowing on 
@@ -250,6 +253,7 @@ taking	           shower keeps on showing	        tangens keep tangenting       
 end keeps on ending	the sequence sequencing	      the elaborating
  	keeps on belabouring		          the gift keeps on giving             the spell       
 keeps on casting	  the capture keeps on keeping `}
+          </span>
         </pre>
       </div>
       <br />
@@ -262,7 +266,6 @@ keeps on casting	  the capture keeps on keeping `}
       <br />
       <br />
       <br />
-          <br />
       <br />
       <br />
       <br />
@@ -272,7 +275,6 @@ keeps on casting	  the capture keeps on keeping `}
       <br />
       <br />
       <br />
-          <br />
       <br />
       <br />
       <br />
@@ -282,19 +284,22 @@ keeps on casting	  the capture keeps on keeping `}
       <br />
       <br />
       <br />
-       <div className={styles.poemBox}>
+      <br />
+      <br />
+      <div className={styles.poemBox}>
         <pre className={styles.poem}>
-          <br />
-          {`At the end of a form       what weighs air       in the neightdt or		   
+          <span className={styles.specialSize}>
+            <br />
+            {`At the end of a form       what weighs air       in the neightdt or		   
               whatt weighs 1		       d0wn thaet’s up 	  might be the scale lb			               
                             oof sbme same same		  same sesame linen		       the 
 roken3ss	            of thhe wager b a con         ddition of prod b	          excsive jelly          
               tasti mhhm tas		       ti abstractd elly	 I had been counting	on 
 sowme a raaated	         dinners ‘nd yet	 the sc1le hd congealed		  
               EVERRYTHING	               into a cake bby vaas		   tli leavn out`}
+          </span>
         </pre>
       </div>
-         <br />
       <br />
       <br />
       <br />
@@ -304,7 +309,6 @@ sowme a raaated	         dinners ‘nd yet	 the sc1le hd congealed
       <br />
       <br />
       <br />
-          <br />
       <br />
       <br />
       <br />
@@ -314,7 +318,6 @@ sowme a raaated	         dinners ‘nd yet	 the sc1le hd congealed
       <br />
       <br />
       <br />
-          <br />
       <br />
       <br />
       <br />
@@ -324,10 +327,14 @@ sowme a raaated	         dinners ‘nd yet	 the sc1le hd congealed
       <br />
       <br />
       <br />
-       <div className={styles.poemBox}>
+      <br />
+      <br />
+      <br />
+      <div className={styles.poemBox}>
         <pre className={styles.poem}>
-          <br />
-          {`At the end of a form       at that red tat at the       fat end that end that well	 at 
+          <span className={styles.specialSize}>
+            <br />
+            {`At the end of a form       at that red tat at the       fat end that end that well	 at 
 that end that that ex	 act that at that gnat’s cock	   that bratty flat cat a 		              
               bit chit chat can’t kill that	       form at said end went that		         sta-
 ble fable rata		          tata have you met yet		             well when was that you’ll 
@@ -335,9 +342,10 @@ have		     to met again or meet 	             on my mark here’s the key
              to the end of that what 		       are we back snatched from scratch  
 snatched the snack perhaps per		                    chance there’s a mat a stale     stair 
 mat on which one could		     step back and and step step`}
+          </span>
         </pre>
       </div>
- <br />
+      <br />
       <br />
       <br />
       <br />
@@ -375,7 +383,7 @@ mat on which one could		     step back and and step step`}
       <br />
 
       <h3 className={styles.poemTitle}>[At Night, Sleep Tight]</h3>
- <br />
+      <br />
       <br />
       <br />
       <br />
@@ -386,44 +394,52 @@ mat on which one could		     step back and and step step`}
       <br />
       <br />
       <div className={styles.proseBox}>
-          Cement rolls down the sturdy hills and it really doesn’t turn anyone on. I won’t
-remember that look in your eyes when you last told me to turn it down a bit. We both
-immediately knew it was a vibe, the sort that comes out of a blasted finisher. In the end
-there were no constraints and we were free to roam around your grandmother’s
-meticulously maintained diaries.
-<br/>
-<br/>
-In the archives, I found some mashed envelopes. They had no signature and no
-devotion, let alone benevolence, stamped onto their front. The backs however…That
-was a different story altogether and I didn’t dare to drag you into it. Nor did I drag the
-touchy subject we were dancing around in synch. Our rotations resembled the
-movement of the tongue fingering some unwanted debris from the towers of chalk.
-<br/>
-<br/>
-When all of this becomes too poetic, just run. You can run like a policewoman after
-being catcalled. This will block the noise, and it should elevate the tantrums thrown
-into the closet earlier as well as the stick figures I had made from scratch. In the caves
-shone the vivid light of a tank which was, you know, just passing by. We huddled into
-the corner, and believe it or not, the cracks in the air made for the night of our lives.
-<br/>
-<br/>
-Indeed, cracking was part of the theme you were commissioned to do a dance piece
-about. Not really about, rather on, or I’d even say over. You know: salacious at best,
-luscious at worst. When you first called me lukewarm, I knew we weren’t going to last.
-At least not much longer than the next commemoration meeting, until which I had to
-regain composure, at least to the outside world which, more often than not, I found by
-shoving the t-shirt up my nipples and inserting the glasses into my eyes.
-<br/>
-<br/>
-As if these words could touch anything in the interiority of your space, as if they could
-intrude into a private cabin which smelled as if it hadn’t been opened since the
-scholastic period! I bet they used to write the book of nature here when I last checked!
-These days, as you are painfully aware, I don’t have the time to check anything
-anymore amidst all the absenting I make myself go through every other month in the
-hope to not say anything but to do so verbosely, like the child who would run down the
-stairs over and over again just to inform their parents about their inability to sleep during
-the reels. I know you would not get involved and it was on me to sweep the shards that
-dropped from their skirt.
+        Cement rolls down the sturdy hills and it really doesn’t turn anyone on.
+        I won’t remember that look in your eyes when you last told me to turn it
+        down a bit. We both immediately knew it was a vibe, the sort that comes
+        out of a blasted finisher. In the end there were no constraints and we
+        were free to roam around your grandmother’s meticulously maintained
+        diaries.
+        <br />
+        <br />
+        In the archives, I found some mashed envelopes. They had no signature
+        and no devotion, let alone benevolence, stamped onto their front. The
+        backs however…That was a different story altogether and I didn’t dare to
+        drag you into it. Nor did I drag the touchy subject we were dancing
+        around in synch. Our rotations resembled the movement of the tongue
+        fingering some unwanted debris from the towers of chalk.
+        <br />
+        <br />
+        When all of this becomes too poetic, just run. You can run like a
+        policewoman after being catcalled. This will block the noise, and it
+        should elevate the tantrums thrown into the closet earlier as well as
+        the stick figures I had made from scratch. In the caves shone the vivid
+        light of a tank which was, you know, just passing by. We huddled into
+        the corner, and believe it or not, the cracks in the air made for the
+        night of our lives.
+        <br />
+        <br />
+        Indeed, cracking was part of the theme you were commissioned to do a
+        dance piece about. Not really about, rather on, or I’d even say over.
+        You know: salacious at best, luscious at worst. When you first called me
+        lukewarm, I knew we weren’t going to last. At least not much longer than
+        the next commemoration meeting, until which I had to regain composure,
+        at least to the outside world which, more often than not, I found by
+        shoving the t-shirt up my nipples and inserting the glasses into my
+        eyes.
+        <br />
+        <br />
+        As if these words could touch anything in the interiority of your space,
+        as if they could intrude into a private cabin which smelled as if it
+        hadn’t been opened since the scholastic period! I bet they used to write
+        the book of nature here when I last checked! These days, as you are
+        painfully aware, I don’t have the time to check anything anymore amidst
+        all the absenting I make myself go through every other month in the hope
+        to not say anything but to do so verbosely, like the child who would run
+        down the stairs over and over again just to inform their parents about
+        their inability to sleep during the reels. I know you would not get
+        involved and it was on me to sweep the shards that dropped from their
+        skirt.
       </div>
       <Footer />
     </>
