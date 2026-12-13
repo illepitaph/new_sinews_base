@@ -104,6 +104,22 @@ export default function Issue10Bios() {
         <br />
         <br />
         <br />
+        <span className={styles.grayInverse}>ALVIN LU</span> is the author of
+        the novels <i>The Hell Screens</i>, <i>Daydreamers</i>, and <i></i>The Lost 
+        Lives of Lena Wu</i>, the latter forthcoming in 2027 from Fiction 
+        Collective 2. 
+          <a
+          className={styles.biosExternalLink}
+          target="_blank"
+          rel="noreferrer"
+          href="https://alvinlu.co/"
+        >
+          {" "}
+          alvinlu.co
+        </a>
+        <br />
+        <br />
+        <br />
         <span className={styles.grayInverse}>REBECCA ARIEL PORTE</span> is a
         member of the Core Faculty at Brooklyn Institute for Social Research.
         Her recently completed manuscript is called{" "}
@@ -166,11 +182,11 @@ export default function Issue10Bios() {
         <br />
         <br />
         <span className={styles.grayInverse}>GENTA NISHKU</span> is a writer,
-        translator, and researcher living in New York City. Her work has appeared
-        in places like <i>Turkoslavia</i>, <i>The Kenyon Review</i>,{" "}
+        translator, and researcher living in New York City. Her work has
+        appeared in places like <i>Turkoslavia</i>, <i>The Kenyon Review</i>,{" "}
         <i>Bennington Review</i>,<i>Washington Square Review</i>,{" "}
-        <i>Minor Literature[s]</i>, and <i>new_sinews</i>, among others. Find her
-        at
+        <i>Minor Literature[s]</i>, and <i>new_sinews</i>, among others. Find
+        her at
         <a
           className={styles.biosExternalLink}
           target="_blank"
