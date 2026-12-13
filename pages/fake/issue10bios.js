@@ -105,7 +105,7 @@ export default function Issue10Bios() {
         <br />
         <br />
         <span className={styles.grayInverse}>ALVIN LU</span> is the author of
-        the novels <i>The Hell Screens</i>, <i>Daydreamers</i>, and <i></i>The Lost 
+        the novels <i>The Hell Screens</i>, <i>Daydreamers</i>, and <i>The Lost 
         Lives of Lena Wu</i>, the latter forthcoming in 2027 from Fiction 
         Collective 2. 
           <a
