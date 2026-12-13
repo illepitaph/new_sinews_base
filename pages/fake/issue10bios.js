@@ -104,11 +104,24 @@ export default function Issue10Bios() {
         <br />
         <br />
         <br />
+        <span className={styles.grayInverse}>BRENDAN WHITE</span> Brendan White
+        is the author of the chapbook <i>The Ballad of the Secret Chiefs</i>{" "}
+        (Z-Axial Press, 2026), and numerous pamphlets of poems, most recently No
+        Natural Buyers. His poems have appeared online at <i>Dialogist</i>,{" "}
+        <i>nonsite</i>, <i>Prelude</i>, <i>Blazing Stadium</i>, and{" "}
+        <i>Chicago Review.</i> He currently serves as the Deputy Chief Financial
+        Officer of the City of Chicago, where he has worked in the Financial
+        Policy division since 2017. He was named a 2025 Rising Star by{" "}
+        <i>The Bond Buyer</i>, a daily newspaper dedicated to the municipal
+        finance industry.
+        <br />
+        <br />
+        <br />
         <span className={styles.grayInverse}>ALVIN LU</span> is the author of
-        the novels <i>The Hell Screens</i>, <i>Daydreamers</i>, and <i>The Lost 
-        Lives of Lena Wu</i>, the latter forthcoming in 2027 from Fiction 
-        Collective 2. 
-          <a
+        the novels <i>The Hell Screens</i>, <i>Daydreamers</i>, and{" "}
+        <i>The Lost Lives of Lena Wu</i>, the latter forthcoming in 2027 from
+        Fiction Collective 2.
+        <a
           className={styles.biosExternalLink}
           target="_blank"
           rel="noreferrer"
