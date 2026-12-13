@@ -625,7 +625,7 @@ export default function Jianghu() {
         out double-stops in the next room over where prospective buyers tried
         out the merchandise. There was a window in that room that looked on to
         the street, and on nice days when it was propped open the practice
-        sounds wafted out to the sidewalks below. Eventually the mounting
+        sounds wafted out to the sidewalk below. Eventually the mounting
         soundtrack to their conversation stopped, and a few minutes of silence
         passed before the door clicked open. A tall woman appeared. She was not
         at all like the mousy music nerds Harriet was used to running into in
