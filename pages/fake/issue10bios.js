@@ -105,8 +105,8 @@ export default function Issue10Bios() {
         <br />
         <br />
         <span className={styles.grayInverse}>BRENDAN WHITE</span> is the author of the chapbook <i>The Ballad of the Secret Chiefs</i>{" "}
-        (Z-Axial Press, 2026), and numerous pamphlets of poems, most recently No
-        Natural Buyers. His poems have appeared online at <i>Dialogist</i>,{" "}
+        (Z-Axial Press, 2026), and numerous pamphlets of poems, most recently <i>No
+        Natural Buyers</i>. His poems have appeared online at <i>Dialogist</i>,{" "}
         <i>nonsite</i>, <i>Prelude</i>, <i>Blazing Stadium</i>, and{" "}
         <i>Chicago Review.</i> He currently serves as the Deputy Chief Financial
         Officer of the City of Chicago, where he has worked in the Financial
