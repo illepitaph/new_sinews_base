@@ -184,7 +184,7 @@ export default function Issue10Bios() {
         <span className={styles.grayInverse}>GENTA NISHKU</span> is a writer,
         translator, and researcher living in New York City. Her work has
         appeared in places like <i>Turkoslavia</i>, <i>The Kenyon Review</i>,{" "}
-        <i>Bennington Review</i>,<i>Washington Square Review</i>,{" "}
+        <i>Bennington Review </i>,<i>Washington Square Review</i>,{" "}
         <i>Minor Literature[s]</i>, and <i>new_sinews</i>, among others. Find
         her at
         <a
