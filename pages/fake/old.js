@@ -209,7 +209,7 @@ the trees and you control the birds.
 Work on perceiving more clearly.
 
 I’ve been seeing the pace of change
-Mean progress glutted and botched.
+mean progress glutted and botched.
 All have brutal jobs and strange 
 millions of things to watch.
 Work on perceiving more clearly.
@@ -246,7 +246,7 @@ Work on perceiving more clearly.
 
 I saw mistletoe cut with a golden sickle
 before they held me down and took my eyes out,  
-Replaced by a pair of nickels.
+replaced by a pair of nickels.
 I don’t sing, I just shout. 
 Work on perceiving more clearly.`}</pre>
 <br />
