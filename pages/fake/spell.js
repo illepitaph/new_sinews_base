@@ -237,18 +237,19 @@ All he could do was blow her nose`}
       <div className={styles.poemBox}>
         <pre className={styles.poem}>
           <br />
-          {`At the end of a forma gift keeps on giving         the task keeps on taking	the shake
-keeps on shaking	  timing keeps on timing		            rhyming keeps on vibing
-	   mining keeps the mine in	forming by forming in		         shining keeps on
-dashing        the show keeps on showing             slowing on keeps speeding            the
-breaks keep on breaking	 I keep on needing one		      keep needing another
-           in the day that keeps on                   dying the star keeps on              shivering
-wishing the	gift that keeps on giving	                  love that keeps on loving	
-mother keeps mothering	insistence insisting	  the fuck keeps on fucking	the 
-fucking on fucking	   the take keeps on taking	          shower keeps on showing	tangens
-keep tangenting       the end keeps on ending	          the sequence sequencing	the
-elaborating 		   keeps on belabouring		                      the gift keeps on giving
-           the spell keeps on casting	the capture keeps on keeping `}
+          {`At the end of a form       a gift keeps on giving              the task keeps on taking	
+              the shake keeps on shaking         timing keeps on timing            rhyming 
+keeps on vibing              mining keeps the mine in	        forming by forming in		         
+              shining keeps on dashing            the show keeps on showing        slowing on 
+keeps speeding              the breaks keep on breaking	   I keep on needing one		      
+              keep needing another                 in the day that keeps on                 dying the 
+star keeps on                 shivering wishing the	  gift that keeps on giving	           love 
+that keeps on loving	             mother keeps mothering	                insistence insisting	  
+              the fuck keeps on fucking	  the fucking on fucking	the take keeps on 
+taking	           shower keeps on showing	        tangens keep tangenting                 the 
+end keeps on ending	the sequence sequencing	      the elaborating
+ 	keeps on belabouring		          the gift keeps on giving             the spell       
+keeps on casting	  the capture keeps on keeping `}
         </pre>
       </div>
       <br />
@@ -284,13 +285,13 @@ elaborating 		   keeps on belabouring		                      the gift keeps on g
        <div className={styles.poemBox}>
         <pre className={styles.poem}>
           <br />
-          {`At the end of a formwhat weighs air		    in the neightdt or		    whatt 
-weighs 1		          d0wn thaet’s up 	   might be the scale lb			               oof 
-sbme same same		     same sesame linen		 the roken3ss	of thhe wager b
-a con  ddition of prod b	     excsive jelly            tasti mhhm tas		            ti
-abstractd elly		             I had been counting	on sowme a raaated	    dinners 
-‘nd yet		           the sc1le hd congealed		  EVERRYTHING	            into a
-cake bby vaas		            tli leavn out`}
+          {`At the end of a form       what weighs air       in the neightdt or		   
+              whatt weighs 1		       d0wn thaet’s up 	  might be the scale lb			               
+                            oof sbme same same		  same sesame linen		       the 
+roken3ss	            of thhe wager b a con         ddition of prod b	          excsive jelly          
+              tasti mhhm tas		       ti abstractd elly	 I had been counting	on 
+sowme a raaated	         dinners ‘nd yet	 the sc1le hd congealed		  
+              EVERRYTHING	               into a cake bby vaas		   tli leavn out`}
         </pre>
       </div>
          <br />
@@ -326,14 +327,14 @@ cake bby vaas		            tli leavn out`}
        <div className={styles.poemBox}>
         <pre className={styles.poem}>
           <br />
-          {`At the end of a form at that red tat at the fat end that end that well	 at that end that
-that ex	       act that at that gnat’s cock	that bratty flat cat a 		              bit chit
-chat can’t kill that	form at said end went that		 stable fable rata		          tata
-have you met yet		             well when was that you’ll have		 to met again or
-meet 	      on my mark here’s the key		      to the end of that what 		       are
-we back snatched from scratch  snatched the snack perhaps per		          chance
-there’s a mat a stalestair mat on which one could		   step back and and step
-step`}
+          {`At the end of a form       at that red tat at the       fat end that end that well	 at 
+that end that that ex	 act that at that gnat’s cock	   that bratty flat cat a 		              
+              bit chit chat can’t kill that	       form at said end went that		         sta-
+ble fable rata		          tata have you met yet		             well when was that you’ll 
+have		     to met again or meet 	             on my mark here’s the key		      
+             to the end of that what 		       are we back snatched from scratch  
+snatched the snack perhaps per		                    chance there’s a mat a stale     stair 
+mat on which one could		     step back and and step step`}
         </pre>
       </div>
  <br />
