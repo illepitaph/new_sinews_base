@@ -555,7 +555,60 @@
   }
 }
 
+@media (width: 1180px) and (height: 820px) {
+
+  .boxSeventeen {
+    top: 63vh;
+  }
+
+ .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:1rem;
+  }
+
+   .boxThirtyTwo, .boxThirtyThree {
+        font-size:0.97rem;
+
+  }
+}
+
+@media (width: 1138px) and (height: 712px) {
+
+  .boxSeventeen {
+    top: 63vh;
+  }
+
+ .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:1rem;
+  }
+
+   .boxThirtyTwo, .boxThirtyThree {
+        font-size:0.97rem;
+
+  }
+}
+
 @media (width: 1133px) and (height: 744px) {
+
+  .boxSeventeen {
+    top: 63vh;
+  }
+
+ .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:1rem;
+  }
+
+   .boxThirtyTwo, .boxThirtyThree {
+        font-size:0.97rem;
+
+  }
+}
+
+@media (width: 1032px) and (height: 1376px) {
+
+    .boxSeventeen {
+    top: 63vh;
+  }
+
  .boxTwentyNine, .boxTwentyNinePointFive  {
     font-size:1rem;
   }
@@ -567,6 +620,11 @@
 }
 
 @media (width: 1024px) and (height: 768px) {
+
+    .boxSeventeen {
+    top: 63vh;
+  }
+
  .boxTwentyNine, .boxTwentyNinePointFive  {
     font-size:1rem;
   }
@@ -606,7 +664,7 @@
   }
 }
 
-@media (max-width: 847px) and (orientation: landscape) {
+@media (max-width: 874px) and (orientation: landscape) {
   .bodyContainer {
     font-size: 0.36rem;
   }
@@ -650,6 +708,28 @@
   }
 }
 
+@media (width: 800px) and (height: 1280px) {
+ .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:1rem;
+    top:25vh;
+    left:9vw;
+  }
+
+   .boxThirtyTwo, .boxThirtyThree {
+    top:96vh;
+    left:70vw;
+    font-size:0.97rem;
+
+  }
+}
+
+
+@media (max-width: 781px) and (orientation: landscape) {
+  .bodyContainer {
+    font-size: 0.34rem;
+  }
+}
+
 @media (max-width: 769px) and (orientation: portrait) {
   .boxFourteen {
     top: 17vh;
@@ -672,6 +752,21 @@
 }
 
 @media (width: 744px) and (height: 1133px) {
+ .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:1rem;
+    top:25vh;
+    left:9vw;
+  }
+
+   .boxThirtyTwo, .boxThirtyThree {
+    top:96vh;
+    left:70vw;
+    font-size:0.97rem;
+
+  }
+}
+
+@media (width: 712px) and (height: 1138px) {
  .boxTwentyNine, .boxTwentyNinePointFive  {
     font-size:1rem;
     top:25vh;
@@ -722,7 +817,7 @@
   }
 }
 
-@media (max-width: 431px) and (orientation: portrait) {
+@media (max-width: 441px) and (orientation: portrait) {
 
   .bodyContainer {
     font-size:0.37rem;
@@ -746,9 +841,9 @@
   }
 
   .boxTwentyNine, .boxTwentyNinePointFive  {
-    font-size:0.8rem;
+    font-size:0.7rem;
     top:26vh;
-    left:7vw;
+    left:9vw;
   }
 
   .boxThirtyTwo, .boxThirtyThree {
