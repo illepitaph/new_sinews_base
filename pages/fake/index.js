@@ -31,7 +31,7 @@ export default function Issue10() {
         </div>
         <div className={styles.boxSix}>
           <Link href="/fake/parties" passHref>
-            chekwube o. danladi_electrosexual
+            chekwube danladi_electrosexual
           </Link>
         </div>
         <div className={styles.boxSeven}>
