@@ -15,95 +15,95 @@ export default function Issue10() {
         <div className={styles.boxOne}>10++</div>
         <div className={styles.boxTwo}>10++</div>
         <div className={styles.boxThree}>
-          <Link href="/fake/obliteration" passHref>
+          <Link href="/issue10/obliteration" passHref>
             yanara friedland_obliteration
           </Link>
         </div>
         <div className={styles.boxFour}>
-          <Link href="/fake/cloudlessness" passHref>
+          <Link href="/issue10/cloudlessness" passHref>
             matthew moore_cloudlessness
           </Link>
         </div>
         <div className={styles.boxFive}>
-          <Link href="/fake/symmetry" passHref>
+          <Link href="/issue10/symmetry" passHref>
             jancie creaney_one eyed, no symmetry
           </Link>
         </div>
         <div className={styles.boxSix}>
-          <Link href="/fake/parties" passHref>
+          <Link href="/issue10/parties" passHref>
             chekwube danladi_electrosexual
           </Link>
         </div>
         <div className={styles.boxSeven}>
-          <Link href="/fake/hobbies" passHref>
+          <Link href="/issue10/hobbies" passHref>
             adrienne raphel_i gave the orchids our lists of names
           </Link>
         </div>
         <div className={styles.boxEight}>
-          <Link href="/fake/baarle" passHref>
+          <Link href="/issue10/baarle" passHref>
             alex nai_baarle
           </Link>
         </div>
         <div className={styles.boxNine}>
-          <Link href="/fake/spell" passHref>
+          <Link href="/issue10/spell" passHref>
             liola mattheis_the spell keeps on casting
           </Link>
         </div>
         <div className={styles.boxTen}>
-          <Link href="/fake/endless" passHref>
+          <Link href="/issue10/endless" passHref>
             zachary gary_along these endless halls
           </Link>
         </div>
         <div className={styles.boxEleven}>
-          <Link href="/fake/old" passHref>
+          <Link href="/issue10/old" passHref>
             brendan white_every moment melts
           </Link>
         </div>
         <div className={styles.boxTwelve}>
-          <Link href="/fake/jianghu" passHref>
+          <Link href="/issue10/jianghu" passHref>
             alvin lu_ji&#x101;ngh&uacute;
           </Link>
         </div>
         <div className={styles.boxThirteen}>
-          <Link href="/fake/secret" passHref>
+          <Link href="/issue10/secret" passHref>
             rebecca ariel porte_constitutive mistakes amount to style
           </Link>
         </div>
         <div className={styles.boxFourteen}>
-          <Link href="/fake/continuous" passHref>
+          <Link href="/issue10/continuous" passHref>
             alex tretbar_in the future we will have been
           </Link>
         </div>
         <div className={styles.boxFifteen}>
-          <Link href="/fake/time" passHref>
+          <Link href="/issue10/time" passHref>
             olga mikolaivna_edge of time
           </Link>
         </div>
         <div className={styles.boxSixteen}>
-          <Link href="/fake/overthere" passHref>
+          <Link href="/issue10/overthere" passHref>
             kat meads_over there
           </Link>
         </div>
         <div className={styles.boxSeventeen}>
           {" "}
-          <Link href="/fake/airplant" passHref>
+          <Link href="/issue10/airplant" passHref>
             brandan griffin_airplant
           </Link>
         </div>
         <div className={styles.boxEighteen}>
-          <Link href="/fake/coward" passHref>
+          <Link href="/issue10/coward" passHref>
             mike corrao_coward
           </Link>
         </div>
         <div className={styles.boxNineteen}>
           {" "}
-          <Link href="/fake/soul" passHref>
+          <Link href="/issue10/soul" passHref>
             genta nishku_sole survivor
           </Link>
         </div>
         <div className={styles.boxTwenty}>
           {" "}
-          <Link href="/fake/bios" passHref>
+          <Link href="/issue10/bios" passHref>
             bios
           </Link>
         </div>
