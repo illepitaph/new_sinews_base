@@ -298,7 +298,7 @@ export default function Airplant() {
           <br />
           click{" "}
           <span className={styles.poemLink}>
-            <Link href="/fake/airplantTwo" passHref>
+            <Link href="/issue10/airplantTwo" passHref>
               &gt;&gt;&gt;here&lt;&lt;&lt;
             </Link>
           </span>{" "}

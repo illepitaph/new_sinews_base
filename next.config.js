@@ -1,7 +1,6 @@
 module.exports = {
   async rewrites() {
     return [
-
       {
         source: "/maitonaut",
         destination: "/books/maitonaut",
@@ -566,7 +565,106 @@ module.exports = {
         source: "/issue9bios",
         destination: "/issue9/bios",
       },
-      
+
+      {
+        source: "/issue10",
+        destination: "/issue10/index",
+      },
+
+      {
+        source: "/obliteration",
+        destination: "/issue10/obliteration",
+      },
+
+      {
+        source: "/cloudlessness",
+        destination: "/issue10/cloudlessness",
+      },
+
+      {
+        source: "/symmetry",
+        destination: "/issue10/symmetry",
+      },
+
+      {
+        source: "/parties",
+        destination: "/issue10/parties",
+      },
+
+      {
+        source: "/hobbies",
+        destination: "/issue10/hobbies",
+      },
+
+      {
+        source: "/baarle",
+        destination: "/issue10/baarle",
+      },
+
+      {
+        source: "/spell",
+        destination: "/issue10/spell",
+      },
+
+      {
+        source: "/endless",
+        destination: "/issue10/endless",
+      },
+
+      {
+        source: "/old",
+        destination: "/issue10/old",
+      },
+
+      {
+        source: "/jianghu",
+        destination: "/issue10/jianghu",
+      },
+
+      {
+        source: "/secret",
+        destination: "/issue10/secret",
+      },
+
+      {
+        source: "/continuous",
+        destination: "/issue10/continuous",
+      },
+
+      {
+        source: "/time",
+        destination: "/issue10/time",
+      },
+
+      {
+        source: "/overthere",
+        destination: "/issue10/overthere",
+      },
+
+      {
+        source: "/airplant",
+        destination: "/issue10/airplant",
+      },
+
+      {
+        source: "/airplantTwo",
+        destination: "/issue10/airplantTwo",
+      },
+
+      {
+        source: "/coward",
+        destination: "/issue10/coward",
+      },
+
+      {
+        source: "/soul",
+        destination: "/issue10/soul",
+      },
+
+      {
+        source: "/issue10bios",
+        destination: "/issue10/bios",
+      },
     ];
   },
 };
