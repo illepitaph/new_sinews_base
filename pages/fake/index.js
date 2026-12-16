@@ -4,7 +4,7 @@ import styles from "../../styles/Issue10.module.css";
 Issue10.title = "new_sinews issue10";
 Issue10.pieceName = "new_sinews issue10";
 Issue10.description =
-  "_newsinews issue8_Andrea Harper+Yongyu Chen+Cary Stough+Logan Fry+Abigail Denton+Valerie Hsiung+Alvin Lu+Elise Houcek+Gabriel Palacios+Israel Bonilla";
+  "_newsinews issue10_Yanara Friedland+Matthew Moore+Jancie Creaney+Chekwube Danladi+Adrienne Raphel+Alex Nai+Liola Mattheis+Zachary Gary+Brendan White+Alvin Lu+Rebecca Ariel Porte+Alex Tretbar+Olga Mikolaivna+Kat Meads+Brandan Griffin+Mike Corrao+Genta Nishku";
 Issue10.image = "https://www.newnewsinews.com/images/Issue10CoverMeta.jpg";
 
 export default function Issue10() {
@@ -103,7 +103,7 @@ export default function Issue10() {
         </div>
         <div className={styles.boxTwenty}>
           {" "}
-          <Link href="/fake/issue10bios" passHref>
+          <Link href="/fake/bios" passHref>
             bios
           </Link>
         </div>
@@ -135,11 +135,11 @@ export default function Issue10() {
         <div className={styles.boxTwentyEight}>issue10++</div>
         <div className={styles.boxTwentyNine}>++new_sinews++</div>
         <div className={styles.boxTwentyNine}>++new_sinews++</div>
-         <div className={styles.boxTwentyNinePointFive}>++new_sinews++</div>
         <div className={styles.boxTwentyNinePointFive}>++new_sinews++</div>
-         <div className={styles.boxThirtyTwo}>++new_sinews++</div>
+        <div className={styles.boxTwentyNinePointFive}>++new_sinews++</div>
         <div className={styles.boxThirtyTwo}>++new_sinews++</div>
-         <div className={styles.boxThirtyThree}>++new_sinews++</div>
+        <div className={styles.boxThirtyTwo}>++new_sinews++</div>
+        <div className={styles.boxThirtyThree}>++new_sinews++</div>
       </div>
     </>
   );

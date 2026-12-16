@@ -122,7 +122,7 @@
   background-color: #00ffff;
   height: auto;
   width: auto;
-  left: 33vw;
+  left: 37vw;
   top: 30vh;
   border: inset snow;
   box-shadow: 3px 3px 10px black;
@@ -478,7 +478,7 @@
 .boxTwentyNine {
   position: absolute;
   color:white;
-  left: 5vw;
+  left: 8vw;
   top: 28vh;
   font-size:1.2rem;
   text-shadow: 1px 1px 5px black;
@@ -490,7 +490,7 @@
 .boxTwentyNinePointFive {
   position: absolute;
   color:white;
-  left: 5.1vw;
+  left: 8.1vw;
   top: 28vh;
   font-size:1.2rem;
   text-shadow: 1px 1px 5px black;
@@ -524,8 +524,8 @@
 
 .boxThirtyTwo {
   position: absolute;
-  left: 82vw;
-  top: 95vh;
+  left: 78vw;
+  top: 94vh;
   font-size:1.2rem;
   text-shadow: 1px 1px 5px black;
   text-transform:lowercase;
@@ -535,8 +535,8 @@
 
 .boxThirtyThree {
   position: absolute;
-  left: 82vw;
-  top: 95.1vh;
+  left: 78vw;
+  top: 94.1vh;
   font-size:1.3rem;
   text-shadow: 1px 1px 5px black;
   text-transform:lowercase;
@@ -544,13 +544,63 @@
   animation: pulse 4s linear infinite;
 }
 
-@media (max-width: 933px) and (orientation: landscape) {
-  .bodyContainer {
-    font-size: 0.45rem;
+@media (width: 1210px) and (height: 834px) {
+ .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:1rem;
+  }
+
+   .boxThirtyTwo, .boxThirtyThree {
+        font-size:0.97rem;
+
   }
 }
 
-@media (max-width: 912px) and (orientation: portrait) {
+@media (width: 1133px) and (height: 744px) {
+ .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:1rem;
+  }
+
+   .boxThirtyTwo, .boxThirtyThree {
+        font-size:0.97rem;
+
+  }
+}
+
+@media (width: 1024px) and (height: 768px) {
+ .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:1rem;
+  }
+
+   .boxThirtyTwo, .boxThirtyThree {
+        font-size:0.97rem;
+
+  }
+}
+
+
+@media (max-width: 969px) and (orientation: landscape) {
+  .bodyContainer {
+    font-size: 0.42rem;
+  }
+
+   .boxTwentyFour {
+    font-size:0.7rem;
+  }
+
+   .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:0.8rem;
+  }
+
+   .boxTwentySeven, .boxTwentyEight {
+    top:3vh;
+   }
+    .boxThirtyTwo, .boxThirtyThree {
+    font-size:0.67rem;
+    }
+
+}
+
+@media (max-width: 916px) and (orientation: portrait) {
   .bodyContainer {
     font-size: 0.4rem;
   }
@@ -558,7 +608,7 @@
 
 @media (max-width: 847px) and (orientation: landscape) {
   .bodyContainer {
-    font-size: 0.4rem;
+    font-size: 0.36rem;
   }
 
   .boxFourteen {
@@ -570,11 +620,80 @@
   }
 }
 
+@media (width: 834px) and (height: 1210px) {
+ .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:1rem;
+    top:25vh;
+    left:9vw;
+  }
+
+  .boxThirtyTwo, .boxThirtyThree {
+    top:96vh;
+    left:70vw;
+    font-size:0.97rem;
+
+  }
+}
+
+@media (width: 820px) and (height: 1180px) {
+ .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:1rem;
+    top:25vh;
+    left:9vw;
+  }
+
+   .boxThirtyTwo, .boxThirtyThree {
+    top:96vh;
+    left:70vw;
+    font-size:0.97rem;
+
+  }
+}
 
 @media (max-width: 769px) and (orientation: portrait) {
   .boxFourteen {
     top: 17vh;
   }
+}
+
+@media (width: 768px) and (height: 1024px) {
+ .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:1rem;
+    top:25vh;
+    left:9vw;
+  }
+
+  .boxThirtyTwo, .boxThirtyThree {
+    top:96vh;
+    left:70vw;
+    font-size:0.97rem;
+
+  }
+}
+
+@media (width: 744px) and (height: 1133px) {
+ .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:1rem;
+    top:25vh;
+    left:9vw;
+  }
+
+   .boxThirtyTwo, .boxThirtyThree {
+    top:96vh;
+    left:70vw;
+    font-size:0.97rem;
+
+  }
+}
+
+@media (max-width: 668px) and (orientation: landscape) {
+  .bodyContainer {
+    font-size: 0.32rem;
+  }
+
+   .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:0.7rem;
+    }
 }
 
 @media (max-width: 541px) and (orientation: portrait) {
@@ -603,19 +722,63 @@
   }
 }
 
-@media (max-width: 430px) and (orientation: portrait) {
+@media (max-width: 431px) and (orientation: portrait) {
 
-   .boxFourteen {
+  .bodyContainer {
+    font-size:0.37rem;
+  }
+
+  .boxThirteen {
+    left:22vw;
+  } 
+  
+  .boxFourteen {
     left: 33vw;
+  }
+
+    .boxTwentyThree, .boxTwentyThreeHalf {
+    top:7vh;
+  }
+
+    .boxTwentyFour {
+      top:44vh;
+    font-size:0.5rem;
+  }
+
+  .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:0.8rem;
+    top:26vh;
+    left:7vw;
+  }
+
+  .boxThirtyTwo, .boxThirtyThree {
+    font-size:0.8rem;
+    left:62vw;
+    top:96vh;
+
   }
 }
 
-@media (max-width: 361px) and (orientation: portrait) {
+@media (max-width: 403px) and (orientation: portrait) {
   .bodyContainer {
     font-size: 0.34rem;
   }
 
+  .boxTen {
+    left:17vw;
+  }
+
    .boxFourteen {
     left: 33vw;
+  }
+
+  .boxTwentyNine, .boxTwentyNinePointFive  {
+    font-size:0.67rem;
+  }
+
+  .boxThirtyTwo, .boxThirtyThree {
+    top:96vh;
+    font-size:0.67rem;
+
   }
 }
