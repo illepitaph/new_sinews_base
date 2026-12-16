@@ -68,7 +68,9 @@ export default function Home() {
                     <button>isreal bonilla_actaeon</button>
                   </Link>
                   <Link href="/issue9/chronology" passHref>
-                    <button>lisa hsiao chen_a chronology of the not too distant future</button>
+                    <button>
+                      lisa hsiao chen_a chronology of the not too distant future
+                    </button>
                   </Link>
                   <Link href="/issue9/grains" passHref>
                     <button>brandon shimoda_grains of rice</button>
@@ -86,7 +88,9 @@ export default function Home() {
                     <button>zack darsee_oops— i</button>
                   </Link>
                   <Link href="/issue9/tations" passHref>
-                    <button>mandy-suzanne wong_fragmen / lamen - tations</button>
+                    <button>
+                      mandy-suzanne wong_fragmen / lamen - tations
+                    </button>
                   </Link>
                   <Link href="/issue9/bios" passHref>
                     <button>issue9_bios</button>
@@ -586,43 +590,64 @@ export default function Home() {
             <span className={styles.snowTypeface}>late empire new writing</span>
             <br />
             <br />
-            <span className={styles.lightTypeface}>_issue_nine_</span>
+            <span className={styles.lightTypeface}>_issue_ten++_</span>
             <br />
             <br />
             <span className={styles.snowTypeface}>featuring</span>
             <br />
             <br />
             <span className={styles.lightTypeface}>
-              zebulon horse
+              yanara friedland
               <br />
               <br />
-              hannah brooks-motl
+              matthew moore
               <br />
               <br />
-              israel bonilla
+              jancie creaney
               <br />
               <br />
-              lisa hsiao chen
+              chekwube danladi
               <br />
               <br />
-              brandon shimoda
+              adrienne raphel
+              <br />
+              <br />
+              alex nai
+              <br />
+              <br />
+              liola mattheis
               <br />
               <br />
               zachary gary
               <br />
               <br />
-              gabriel palacios
+              brendan white
               <br />
               <br />
-              amelia moriarty
+              alvin lu
               <br />
               <br />
-              zack darsee
+              rebecca ariel porte
               <br />
               <br />
-              mandy-suzanne wong
+              alex tretbar
               <br />
               <br />
+              olga mikolaivna
+              <br />
+              <br />
+              kat meads
+              <br />
+              <br />
+              brandan griffin
+              <br />
+              <br />
+              mike corrao
+              <br />
+              <br />
+              genta nishku
+               <br/>
+              <br/>
             </span>
             <span className={styles.snowTypeface}>
               <i>now showing</i>
