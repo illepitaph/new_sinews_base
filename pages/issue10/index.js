@@ -20,8 +20,8 @@ export default function Issue10() {
           </Link>
         </div>
         <div className={styles.boxFour}>
-          <Link href="/issue10/cloudlessness" passHref>
-            matthew moore_cloudlessness
+          <Link href="/issue10/fromall" passHref>
+            matthew moore_from all
           </Link>
         </div>
         <div className={styles.boxFive}>
