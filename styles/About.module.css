@@ -451,6 +451,28 @@
   }
 }
 
+@media (width: 900px) and (height: 1440px) {
+  .siteNav {
+    margin-right: 18vw;
+  }
+
+  .siteNav > .dropDown > a > button,
+  .home {
+    width: 8rem;
+    font-size: 1rem;
+    margin-bottom: 1.7vh;
+    padding: 9px 16px;
+    opacity: 0.9;
+  }
+
+  .home {
+    font-size: 0.82rem;
+    color: white;
+    text-shadow: 1px 1px gray;
+    margin-top: 0.1vh;
+  }
+}
+
 @media (max-width: 855px) and (orientation: landscape) {
   .middle {
     width: 99vw;
