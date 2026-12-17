@@ -90,7 +90,7 @@
 .home {
   border: none;
   font-family: "lores-9-plus-narrow", monospace;
-  font-size: 0.87rem;
+  font-size: 0.83rem;
   background-color: #b0b0b0;
   color: snow;
   opacity: 0.8;
@@ -111,7 +111,7 @@
 
 .siteNav > .dropDown > a > button,
 .home {
-  margin-right: 2px;
+  margin-right: 1px;
 }
 
 .issueContentClosed {
@@ -228,10 +228,25 @@
   }
 }
 
+@media (width: 1280px) and (height: 950px) {
+  .siteNav > .dropDown > a > button,
+  .home {
+    font-size:0.75rem;
+  }
+}
+
 @media (width: 1280px) and (height: 800px) {
   .siteNav > .dropDown > a > button,
   .home {
-    font-size: 0.75rem;
+    font-size:0.75rem;
+  }
+}
+
+@media (width: 1210px) and (height: 834px) {
+  .siteNav > .dropDown > a > button,
+  .home {
+    font-size:0.7rem;
+    letter-spacing:0;
   }
 }
 
@@ -239,13 +254,15 @@
   .siteNav > .dropDown > a > button,
   .home {
     font-size: 0.67rem;
+    letter-spacing:0;
   }
 }
 
 @media (width: 1180px) and (height: 820px) {
   .siteNav > .dropDown > a > button,
   .home {
-    padding: 11px 3px;
+   font-size:0.67rem;
+   letter-spacing:0;
     opacity: 0.9;
   }
 
@@ -254,11 +271,48 @@
   }
 }
 
+@media (width: 1138px) and (height: 712px) {
+  .siteNav > .dropDown > a > button,
+  .home {
+    font-size:0.6rem;
+    opacity: 0.9;
+  }
+
+  .siteNav > .dropDown > a > button {
+    margin-right: 2px;
+  }
+}
+
+@media (width: 1133px) and (height: 744px) {
+  .siteNav > .dropDown > a > button,
+  .home {
+    font-size:0.6rem;
+    opacity: 0.9;
+  }
+
+  .siteNav > .dropDown > a > button {
+    margin-right: 2px;
+  }
+}
+
+
 @media (width: 1080px) and (height: 810px) {
   .siteNav > .dropDown > a > button,
   .home {
-    padding: 9px 2px;
-    font-size: 0.7rem;
+    font-size:0.6rem;
+    opacity: 0.9;
+  }
+
+  .siteNav > .dropDown > a > button {
+    margin-right: 1px;
+  }
+}
+
+@media (width: 1032px) and (height: 1376px) {
+  .siteNav > .dropDown > a > button,
+  .home {
+    font-size:0.6rem;
+    letter-spacing:0;
     opacity: 0.9;
   }
 
@@ -293,18 +347,20 @@
 @media (width: 1024px) and (height: 768px) {
   .siteNav > .dropDown > a > button,
   .home {
-    font-size: 0.84rem;
-    padding: 9px 1px;
-    opacity: 0.9;
+    font-size: 0.6rem;
+    letter-spacing:0;
+    opacity:1;
+    padding:2px 4px;
   }
 }
 
 @media (width: 1024px) and (height: 600px) {
   .siteNav > .dropDown > a > button,
   .home {
-    font-size: 0.79rem;
-    padding: 9px 3px;
-    opacity: 0.9;
+    font-size: 0.6rem;
+    letter-spacing:0;
+    opacity:1;
+    padding:2px 4px;
   }
 }
 
@@ -346,7 +402,7 @@
   }
 }
 
-@media (max-width: 932px) and (orientation: landscape) {
+@media (max-width: 969px) and (orientation: landscape) {
   .iconPlusSitebar > div {
     width: 25vw;
     height: 45vh;
@@ -406,6 +462,28 @@
 }
 
 @media (width: 853px) and (height: 1280px) {
+  .siteNav {
+    margin-right: 18vw;
+  }
+
+  .siteNav > .dropDown > a > button,
+  .home {
+    width: 8rem;
+    font-size: 1rem;
+    margin-bottom: 1.7vh;
+    padding: 2px 4px;
+    opacity: 0.9;
+  }
+
+  .home {
+    font-size: 0.82rem;
+    color: white;
+    text-shadow: 1px 1px gray;
+    margin-top: 0.1vh;
+  }
+}
+
+@media (width: 834px) and (height: 1210px) {
   .siteNav {
     margin-right: 18vw;
   }
@@ -493,6 +571,13 @@
   }
 }
 
+@media (max-width: 801px) and (orientation: landscape) {
+  .darkTypeface {
+    font-size: 1.5rem;
+  }
+}
+
+
 @media (width: 800px) and (height: 1280px) {
   .siteNav {
     margin-right: 18vw;
@@ -537,9 +622,25 @@
   }
 }
 
-@media (max-width: 801px) and (orientation: landscape) {
-  .darkTypeface {
-    font-size: 1.5rem;
+@media (width: 744px) and (height: 1133px) {
+  .siteNav {
+    margin-right: 18vw;
+  }
+
+  .siteNav > .dropDown > a > button,
+  .home {
+    width: 8rem;
+    font-size: 1rem;
+    margin-bottom: 1.7vh;
+    padding: 2px 4px;
+    opacity: 0.9;
+  }
+
+  .home {
+    font-size: 0.82rem;
+    color: white;
+    text-shadow: 1px 1px gray;
+    margin-top: 0.1vh;
   }
 }
 
@@ -551,6 +652,29 @@
   .siteNav > .dropDown > a > button,
   .home {
     padding: 1px 3px;
+  }
+}
+
+
+@media (width: 712px) and (height: 1138px) {
+  .siteNav {
+    margin-right: 18vw;
+  }
+
+  .siteNav > .dropDown > a > button,
+  .home {
+    width: 8rem;
+    font-size: 1rem;
+    margin-bottom: 1.7vh;
+    padding: 2px 4px;
+    opacity: 0.9;
+  }
+
+  .home {
+    font-size: 0.82rem;
+    color: white;
+    text-shadow: 1px 1px gray;
+    margin-top: 0.1vh;
   }
 }
 
@@ -578,7 +702,7 @@
   .siteNav > .dropDown > a > button,
   .home {
     padding: 4px 2px;
-    margin-bottom: 1vh;
+    margin-bottom: 2px;
   }
 }
 
