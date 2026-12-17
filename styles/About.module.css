@@ -134,6 +134,7 @@
   flex-flow: column wrap;
   position: absolute;
   width: 15vw;
+  z-index:99;
 }
 
 .issueContentOpen > a > button {
