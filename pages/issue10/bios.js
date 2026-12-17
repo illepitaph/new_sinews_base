@@ -25,6 +25,18 @@ export default function Issue10Bios() {
       <StandardProse>
         <br />
         <br />
+        <span className={styles.grayInverse}>YANARA FRIEDLAND </span> is a
+        writer, translator, and educator born in Berlin. She is the author of
+       <i> Uncountry</i>: <i>A Mythology</i> (Noemi Press, 2016), <i>Groundswell</i> (Essay Press,
+        2021), and <i>Thanatographies</i> (FC2/University of Alabama Press, 2026). Her
+        work explores the effects of dislocation on memory and language,
+        engaging with multilingual and transhistorical spaces through archival
+        research and in collaboration with other artists. She teaches creative
+        writing and literature at Fairhaven College of Interdisciplinary Studies
+        and co-runs the reading series Mutter Courage in the Pacific Northwest.
+        <br />
+        <br />
+        <br />
         <span className={styles.grayInverse}>JANCIE CREANEY</span> is a writer
         from Montreal. Her work has appeared in UDP’s <i>Second Factory</i>,{" "}
         <i>American Chordata</i>, <i>The Ex-Puritan</i>, and elsewhere. You can
@@ -104,13 +116,14 @@ export default function Issue10Bios() {
         <br />
         <br />
         <br />
-        <span className={styles.grayInverse}>BRENDAN WHITE</span> is the author of the chapbook <i>The Ballad of the Secret Chiefs</i>{" "}
-        (Z-Axial Press, 2026), and numerous pamphlets of poems, most recently <i>No
-        Natural Buyers</i>. His poems have appeared online at <i>Dialogist</i>,{" "}
-        <i>nonsite</i>, <i>Prelude</i>, <i>Blazing Stadium</i>, and{" "}
-        <i>Chicago Review.</i> He currently serves as the Deputy Chief Financial
-        Officer of the City of Chicago, where he has worked in the Financial
-        Policy division since 2017. He was named a 2025 Rising Star by{" "}
+        <span className={styles.grayInverse}>BRENDAN WHITE</span> is the author
+        of the chapbook <i>The Ballad of the Secret Chiefs</i> (Z-Axial Press,
+        2026), and numerous pamphlets of poems, most recently{" "}
+        <i>No Natural Buyers</i>. His poems have appeared online at{" "}
+        <i>Dialogist</i>, <i>nonsite</i>, <i>Prelude</i>, <i>Blazing Stadium</i>
+        , and <i>Chicago Review.</i> He currently serves as the Deputy Chief
+        Financial Officer of the City of Chicago, where he has worked in the
+        Financial Policy division since 2017. He was named a 2025 Rising Star by{" "}
         <i>The Bond Buyer</i>, a daily newspaper dedicated to the municipal
         finance industry.
         <br />
