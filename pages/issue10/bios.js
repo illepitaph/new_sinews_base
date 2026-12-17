@@ -27,13 +27,23 @@ export default function Issue10Bios() {
         <br />
         <span className={styles.grayInverse}>YANARA FRIEDLAND </span> is a
         writer, translator, and educator born in Berlin. She is the author of
-       <i> Uncountry</i>: <i>A Mythology</i> (Noemi Press, 2016), <i>Groundswell</i> (Essay Press,
-        2021), and <i>Thanatographies</i> (FC2/University of Alabama Press, 2026). Her
-        work explores the effects of dislocation on memory and language,
-        engaging with multilingual and transhistorical spaces through archival
-        research and in collaboration with other artists. She teaches creative
-        writing and literature at Fairhaven College of Interdisciplinary Studies
-        and co-runs the reading series Mutter Courage in the Pacific Northwest.
+        <i> Uncountry</i>: <i>A Mythology</i> (Noemi Press, 2016),{" "}
+        <i>Groundswell</i> (Essay Press, 2021), and <i>Thanatographies</i>{" "}
+        (FC2/University of Alabama Press, 2026). Her work explores the effects
+        of dislocation on memory and language, engaging with multilingual and
+        transhistorical spaces through archival research and in collaboration
+        with other artists. She teaches creative writing and literature at
+        Fairhaven College of Interdisciplinary Studies and co-runs the reading
+        series Mutter Courage in the Pacific Northwest.
+        <br />
+        <br />
+        <br />
+        <span className={styles.grayInverse}>MATTHEW MOORE </span> is a PhD
+        student in English at the University of Georgia. He is the author of a
+        poetry collection, <i>The Reckoning of Jeanne d</i>’<i>Antietam</i>{" "}
+        (University of Nevada Press, 2023), and the translator of{" "}
+        <i>Opera Buffa</i> by Tomaž Šalamun (Black Ocean, 2022) and{" "}
+        <i>Padova</i> by Igo Gruden (Adjunct Press, 2022).
         <br />
         <br />
         <br />
