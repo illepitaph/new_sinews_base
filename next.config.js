@@ -577,8 +577,8 @@ module.exports = {
       },
 
       {
-        source: "/cloudlessness",
-        destination: "/issue10/cloudlessness",
+        source: "/fromall",
+        destination: "/issue10/fromall",
       },
 
       {
