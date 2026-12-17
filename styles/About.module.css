@@ -601,7 +601,7 @@
   .siteNav > .dropDown > a > button,
   .home {
     width: 8rem;
-     font-size:1rem
+     font-size:1rem;
     margin-bottom: 2px;
     padding: 2px 4px;
     opacity: 0.9;
