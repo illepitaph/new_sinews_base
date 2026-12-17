@@ -429,6 +429,26 @@
   }
 }
 
+@media (width: 950px) and (height: 1280px) {
+  .siteNav {
+    margin-right: 18vw;
+  }
+
+  .siteNav > .dropDown > a > button,
+  .home {
+    width: 8rem;
+    font-size: 0.9rem;
+      opacity: 0.9;
+  }
+
+  .home {
+    font-size: 0.82rem;
+    color: white;
+    text-shadow: 1px 1px gray;
+    margin-top: 0.1vh;
+  }
+}
+
 @media (width: 912px) and (height: 1368px) {
   .siteNav {
     margin-right: 18vw;
@@ -460,9 +480,7 @@
   .home {
     width: 8rem;
     font-size: 0.9rem;
-    margin-bottom: 1.7vh;
-    padding: 9px 16px;
-    opacity: 0.9;
+      opacity: 0.9;
   }
 
   .home {
@@ -493,7 +511,6 @@
   .home {
     width: 8rem;
     font-size: 1rem;
-    margin-bottom: 1.7vh;
     padding: 2px 4px;
     opacity: 0.9;
   }
@@ -515,8 +532,6 @@
   .home {
     width: 8rem;
     font-size: 1rem;
-    margin-bottom: 1.7vh;
-    padding: 2px 4px;
     opacity: 0.9;
   }
 
@@ -537,8 +552,6 @@
   .home {
     width: 8rem;
     font-size: 1rem;
-    margin-bottom: 1.7vh;
-    padding: 2px 4px;
     opacity: 0.9;
   }
 
@@ -559,8 +572,6 @@
   .home {
     width: 8rem;
     font-size: 1rem;
-    margin-bottom: 1.7vh;
-    padding: 2px 4px;
     opacity: 0.9;
   }
 
@@ -581,8 +592,6 @@
   .home {
     width: 8rem;
     font-size: 1rem;
-    margin-bottom: 1.7vh;
-    padding: 2px 4px;
     opacity: 0.9;
   }
 
@@ -610,8 +619,6 @@
   .home {
     width: 8rem;
     font-size: 1rem;
-    margin-bottom: 1.7vh;
-    padding: 2px 4px;
     opacity: 0.9;
   }
 
@@ -632,8 +639,6 @@
   .home {
     width: 8rem;
     font-size: 1rem;
-    margin-bottom: 1.7vh;
-    padding: 2px 4px;
     opacity: 0.9;
   }
 
@@ -654,8 +659,6 @@
   .home {
     width: 8rem;
     font-size: 1rem;
-    margin-bottom: 1.7vh;
-    padding: 2px 4px;
     opacity: 0.9;
   }
 
