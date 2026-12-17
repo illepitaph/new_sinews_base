@@ -107,6 +107,7 @@
   font-size: 0.67rem;
   letter-spacing:-0.5px;
   color:black;
+  text-shadow:1px 1px white;
 }
 
 .siteNav > .dropDown > a > button,
