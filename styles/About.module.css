@@ -147,7 +147,7 @@
   padding: 4px 7px;
   text-align: left;
   text-transform: lowercase;
-  letter-spacing: 0.2px;
+  letter-spacing: 0;
   cursor: pointer;
   z-index: 99;
 }
