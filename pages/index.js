@@ -10,6 +10,8 @@ Home.description =
 Home.image = "https://www.newnewsinews.com/images/SplashPage.jpg";
 
 export default function Home() {
+  const [issueTenDropdownClass, setIssueTenDropdownClass] =
+    useState("issueContentClosed");
   const [issueNineDropdownClass, setIssueNineDropdownClass] =
     useState("issueContentClosed");
   const [issueEightDropdownClass, setIssueEightDropdownClass] =
@@ -42,6 +44,82 @@ export default function Home() {
               <div className={styles.iconImage}></div>
             </Link>
             <nav className={styles.siteNav}>
+              <div
+                className={styles.dropDown}
+                onMouseEnter={() => {
+                  setIssueTenDropdownClass("issueContentOpen");
+                }}
+                onMouseLeave={() => {
+                  setIssueTenDropdownClass("issueContentClosed");
+                }}
+              >
+                <Link href="/issue10" passHref>
+                  <button>issue_10++</button>
+                </Link>
+                <div className={styles[issueTenDropdownClass]}>
+                  <Link href="/issue10" passHref>
+                    <button>new_sinews_issue10++</button>
+                  </Link>
+                  <Link href="/issue10/obliteration" passHref>
+                    <button>yanara friedland_obliteration</button>
+                  </Link>
+                  <Link href="/issue10/fromall" passHref>
+                    <button>matthew moore_from all</button>
+                  </Link>
+                  <Link href="/issue10/symmetry" passHref>
+                    <button>jancie creaney_one eyed, no symmetry</button>
+                  </Link>
+                  <Link href="/issue10/parties" passHref>
+                    <button>chekwube danladi_electrosexual</button>
+                  </Link>
+                  <Link href="/issue10/hobbies" passHref>
+                    <button>
+                      adrienne raphel_i gave the orchids our lists of names
+                    </button>
+                  </Link>
+                  <Link href="/issue10/baarle" passHref>
+                    <button>alex nai_baarle</button>
+                  </Link>
+                  <Link href="/issue10/spell" passHref>
+                    <button>liola mattheis_the spell keeps on casting</button>
+                  </Link>
+                  <Link href="/issue10/endless" passHref>
+                    <button>zachary gary_along these endless halls</button>
+                  </Link>
+                  <Link href="/issue10/old" passHref>
+                    <button>brendan white_every moment melts</button>
+                  </Link>
+                  <Link href="/issue10/jianghu" passHref>
+                    <button>alvin lu_jiānghú</button>
+                  </Link>
+                  <Link href="/issue10/secret" passHref>
+                    <button>
+                      rebecca ariel porte_constitutive mistakes amount to style
+                    </button>
+                  </Link>
+                   <Link href="/issue10/continuous" passHref>
+                    <button>alex tretbar_in the future we will have been</button>
+                  </Link>
+                   <Link href="/issue10/time" passHref>
+                    <button>olga mikolaivna_edge of time</button>
+                  </Link>
+                   <Link href="/issue10/overthere" passHref>
+                    <button>kat meads_over there</button>
+                  </Link>
+                    <Link href="/issue10/airplant" passHref>
+                    <button>brandan griffin_airplant</button>
+                  </Link>
+                    <Link href="/issue10/coward" passHref>
+                    <button>mike corrao_coward</button>
+                  </Link>
+                   <Link href="/issue10/soul" passHref>
+                    <button>genta nishku_sole survivor</button>
+                  </Link>
+                   <Link href="/issue10/bios" passHref>
+                    <button>issue10_bios</button>
+                  </Link>
+                </div>
+              </div>
               <div
                 className={styles.dropDown}
                 onMouseEnter={() => {
@@ -646,8 +724,8 @@ export default function Home() {
               <br />
               <br />
               genta nishku
-               <br/>
-              <br/>
+              <br />
+              <br />
             </span>
             <span className={styles.snowTypeface}>
               <i>now showing</i>

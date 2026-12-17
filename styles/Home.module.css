@@ -97,17 +97,17 @@
 
 .siteNav > .dropDown > a > button,
 .about {
-  border: none;
   font-family: "lores-9-plus-narrow", monospace;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   background-color: #b0b0b0;
   color: snow;
   opacity: 0.8;
   padding: 7px 7px;
   border: 2px ridge white;
   border-radius: 45px;
+  text-shadow:1px 1px 2px black;
   text-transform: lowercase;
-  letter-spacing: 0.5px;
+  letter-spacing: -0.05rem;
   cursor: pointer;
   transition: 1.2s background-color;
 }
@@ -135,6 +135,11 @@
   flex-flow: column wrap;
   position: absolute;
   width: 35vw;
+  z-index:99;
+}
+
+.issueContentOpen:first-child {
+  max-height:40vh;
 }
 
 .issueContentOpen > a > button {
@@ -228,6 +233,39 @@
 
   .siteNav > .dropDown > a > button,
   .about {
+    font-size: 0.8rem;
+  }
+}
+
+@media (width: 1280px) and (height: 950px) {
+  .siteNav {
+    margin-right: 1%;
+  }
+
+  .siteNav > .dropDown > a > button,
+  .about {
+    font-size: 0.9rem;
+  }
+}
+
+@media (width: 1280px) and (height: 800px) {
+  .siteNav {
+    margin-right: 1%;
+  }
+
+  .siteNav > .dropDown > a > button,
+  .about {
+    font-size: 0.9rem;
+  }
+}
+
+@media (width: 1210px) and (height: 834px) {
+  .siteNav {
+    margin-right: 1%;
+  }
+
+  .siteNav > .dropDown > a > button,
+  .about {
     font-size: 0.85rem;
   }
 }
@@ -239,7 +277,29 @@
 
   .siteNav > .dropDown > a > button,
   .about {
-    font-size: 0.85rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (width: 1138px) and (height: 712px) {
+  .siteNav {
+    margin-right: 1%;
+  }
+
+  .siteNav > .dropDown > a > button,
+  .about {
+    font-size: 0.8rem;
+  }
+}
+
+@media (width: 1133px) and (height: 744px) {
+  .siteNav {
+    margin-right: 1%;
+  }
+
+  .siteNav > .dropDown > a > button,
+  .about {
+    font-size: 0.8rem;
   }
 }
 
@@ -338,9 +398,9 @@
   .home,
   .about {
     width: 6rem;
-    font-size: 0.8rem;
-    margin-bottom: 2vh;
-    padding: 9px 16px;
+    font-size: 0.9rem;
+    margin-bottom: 1vh;
+    padding: 1px 2px;
     opacity: 0.9;
   }
 
@@ -349,7 +409,7 @@
   }
 }
 
-@media (max-width: 932px) and (orientation: landscape) {
+@media (max-width: 969px) and (orientation: landscape) {
   .iconImage {
     width: 55vw;
     height: 55vh;
@@ -363,7 +423,8 @@
   .siteNav > .dropDown > a > button,
   .home,
   .about {
-    padding: 1px 3px;
+    padding: 1px 2px;
+    margin-bottom: 0.75vh;
   }
 
   .graffiti {
@@ -421,7 +482,6 @@
   .about {
     width: 8rem;
     font-size: 1rem;
-    margin-bottom: 1.7vh;
     padding: 6px 11px;
     opacity: 0.9;
   }
@@ -436,7 +496,6 @@
   .about {
     width: 8rem;
     font-size: 1rem;
-    margin-bottom: 1.7vh;
     padding: 6px 11px;
     opacity: 0.9;
   }
@@ -445,8 +504,9 @@
 @media (max-width: 812px) and (orientation: landscape) {
   .siteNav > .dropDown > a > button,
   .about {
+    font-size:0.8rem;
     padding: 1px 2px;
-    margin-bottom: 4vh;
+    margin-bottom: 1vh;
     opacity: 0.8;
   }
 }
@@ -460,7 +520,6 @@
   .about {
     width: 8rem;
     font-size: 1rem;
-    margin-bottom: 1.7vh;
     padding: 6px 11px;
     opacity: 0.9;
   }
@@ -475,7 +534,6 @@
   .about {
     width: 8rem;
     font-size: 1rem;
-    margin-bottom: 1.7vh;
     padding: 6px 11px;
     opacity: 0.9;
   }
@@ -490,7 +548,6 @@
   .about {
     width: 8rem;
     font-size: 1rem;
-    margin-bottom: 1.7vh;
     padding: 6px 11px;
     opacity: 0.9;
   }
@@ -513,8 +570,7 @@
 @media (max-width: 668px) and (orientation: landscape) {
   .siteNav > .dropDown > a > button,
   .about {
-    padding: 3px 7px;
-    margin-bottom: 2vh;
+     font-size:0.7rem;
   }
 }
 
@@ -548,8 +604,8 @@
 
   .siteNav > .dropDown > a > button,
   .about {
-    margin-bottom: 0.5rem;
-    padding: 4px 8px;
+    margin-bottom: 0.35rem;
+    padding: 1px 2px;
   }
 }
 
@@ -564,14 +620,6 @@
 
   .snowTypeface {
     font-size: 1.7rem;
-  }
-}
-
-@media (max-width: 361px) and (orientation: portrait) {
-  
-  .siteNav > .dropDown > a > button,
-  .about {
-    padding: 2px 4px;
   }
 }
 
