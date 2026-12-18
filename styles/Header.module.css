@@ -128,7 +128,8 @@
 
 .home {
   color: white;
-  font-size: 0.73rem;
+  font-size: 0.7rem;
+  letter-spacing:0;
   text-shadow: 2px 2px gray;
 }
 
