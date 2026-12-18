@@ -14,8 +14,12 @@ Books.description = "new_sinews ~ late empire new writing ~ books";
 Books.image = "https://www.newnewsinews.com/images/Books.jpg";
 
 export default function Books() {
+  const [issueTenDropdownClass, setIssueTenDropdownClass] =
+    useState("issueContentClosed");
+  const [issueNineDropdownClass, setIssueNineDropdownClass] =
+    useState("issueContentClosed");
   const [issueEightDropdownClass, setIssueEightDropdownClass] =
-  useState("issueContentClosed");
+    useState("issueContentClosed");
   const [issueSevenDropdownClass, setIssueSevenDropdownClass] =
     useState("issueContentClosed");
   const [issueSixDropdownClass, setIssueSixDropdownClass] =
@@ -41,59 +45,186 @@ export default function Books() {
             <div className={styles.iconImage}></div>
           </Link>
           <nav className={styles.siteNav}>
-          <div
-                className={styles.dropDown}
-                onMouseEnter={() => {
-                  setIssueEightDropdownClass("issueContentOpen");
-                }}
-                onMouseLeave={() => {
-                  setIssueEightDropdownClass("issueContentClosed");
-                }}
-              >
-                <Link href="/issue8" passHref>
-                  <button>issue_8</button>
+            <div
+              className={styles.dropDown}
+              onMouseEnter={() => {
+                setIssueTenDropdownClass("issueContentOpen");
+              }}
+              onMouseLeave={() => {
+                setIssueTenDropdownClass("issueContentClosed");
+              }}
+            >
+              <Link href="/issue10" passHref>
+                <button>issue_10++</button>
+              </Link>
+              <div className={styles[issueTenDropdownClass]}>
+                <Link href="/issue10" passHref>
+                  <button>new_sinews_issue10++</button>
                 </Link>
-                <div className={styles[issueEightDropdownClass]}>
-                  <Link href="/issue8" passHref>
-                    <button>new_sinews_issue8</button>
-                  </Link>
-                  <Link href="/issue8/father" passHref>
-                    <button>andrea harper_father figure</button>
-                  </Link>
-                  <Link href="/issue8/memory" passHref>
-                    <button>yongyu chen_tell the memory</button>
-                  </Link>
-                  <Link href="/issue8/nails" passHref>
-                    <button>cary stough_nails</button>
-                  </Link>
-                  <Link href="/issue8/fry" passHref>
-                    <button>logan fry_an If unfixed</button>
-                  </Link>
-                  <Link href="/issue8/credits" passHref>
-                    <button>abigail denton_post-credits scene</button>
-                  </Link>
-                  <Link href="/issue8/drug" passHref>
-                    <button>
-                      valerie hsiung_giving off deep earth
-                    </button>
-                  </Link>
-                  <Link href="/issue8/album" passHref>
-                    <button>alvin lu_the white album</button>
-                  </Link>
-                  <Link href="/issue8/houcek" passHref>
-                    <button>elise houcek_totally distant</button>
-                  </Link>
-                  <Link href="/issue8/videosouls" passHref>
-                    <button>gabriel palacios_videosouls</button>
-                  </Link>
-                  <Link href="/issue8/bonilla" passHref>
-                    <button>israel bonilla_harimàte</button>
-                  </Link>
-                  <Link href="/issue8/bios" passHref>
-                    <button>issue8_bios</button>
-                  </Link>
-                </div>
+                <Link href="/issue10/obliteration" passHref>
+                  <button>yanara friedland_obliteration</button>
+                </Link>
+                <Link href="/issue10/fromall" passHref>
+                  <button>matthew moore_from all</button>
+                </Link>
+                <Link href="/issue10/symmetry" passHref>
+                  <button>jancie creaney_one eyed, no symmetry</button>
+                </Link>
+                <Link href="/issue10/parties" passHref>
+                  <button>chekwube danladi_electrosexual</button>
+                </Link>
+                <Link href="/issue10/hobbies" passHref>
+                  <button>
+                    adrienne raphel_i gave the orchids our lists of names
+                  </button>
+                </Link>
+                <Link href="/issue10/baarle" passHref>
+                  <button>alex nai_baarle</button>
+                </Link>
+                <Link href="/issue10/spell" passHref>
+                  <button>liola mattheis_the spell keeps on casting</button>
+                </Link>
+                <Link href="/issue10/endless" passHref>
+                  <button>zachary gary_along these endless halls</button>
+                </Link>
+                <Link href="/issue10/old" passHref>
+                  <button>brendan white_every moment melts</button>
+                </Link>
+                <Link href="/issue10/jianghu" passHref>
+                  <button>alvin lu_jiānghú</button>
+                </Link>
+                <Link href="/issue10/secret" passHref>
+                  <button>
+                    rebecca ariel porte_constitutive mistakes amount to style
+                  </button>
+                </Link>
+                <Link href="/issue10/continuous" passHref>
+                  <button>alex tretbar_in the future we will have been</button>
+                </Link>
+                <Link href="/issue10/time" passHref>
+                  <button>olga mikolaivna_edge of time</button>
+                </Link>
+                <Link href="/issue10/overthere" passHref>
+                  <button>kat meads_over there</button>
+                </Link>
+                <Link href="/issue10/airplant" passHref>
+                  <button>brandan griffin_airplant</button>
+                </Link>
+                <Link href="/issue10/coward" passHref>
+                  <button>mike corrao_coward</button>
+                </Link>
+                <Link href="/issue10/soul" passHref>
+                  <button>genta nishku_sole survivor</button>
+                </Link>
+                <Link href="/issue10/bios" passHref>
+                  <button>issue10_bios</button>
+                </Link>
               </div>
+            </div>
+            <div
+              className={styles.dropDown}
+              onMouseEnter={() => {
+                setIssueNineDropdownClass("issueContentOpen");
+              }}
+              onMouseLeave={() => {
+                setIssueNineDropdownClass("issueContentClosed");
+              }}
+            >
+              <Link href="/issue9" passHref>
+                <button>issue_9</button>
+              </Link>
+              <div className={styles[issueNineDropdownClass]}>
+                <Link href="/issue9" passHref>
+                  <button>new_sinews_issue9</button>
+                </Link>
+                <Link href="/issue9/shortbread" passHref>
+                  <button>zebulon horse_shortbread</button>
+                </Link>
+                <Link href="/issue9/blazes" passHref>
+                  <button>hannah brooks-motl_blazes (trails)</button>
+                </Link>
+                <Link href="/issue9/actaeon" passHref>
+                  <button>isreal bonilla_actaeon</button>
+                </Link>
+                <Link href="/issue9/chronology" passHref>
+                  <button>
+                    lisa hsiao chen_a chronology of the not too distant future
+                  </button>
+                </Link>
+                <Link href="/issue9/grains" passHref>
+                  <button>brandon shimoda_grains of rice</button>
+                </Link>
+                <Link href="/issue9/entries" passHref>
+                  <button>zachary gary_entries</button>
+                </Link>
+                <Link href="/issue9/graffito" passHref>
+                  <button>gabriel palacios_fuck i look like</button>
+                </Link>
+                <Link href="/issue9/apollo" passHref>
+                  <button>amelia moriarty_apollo in tokyo</button>
+                </Link>
+                <Link href="/issue9/darsee" passHref>
+                  <button>zack darsee_oops— i</button>
+                </Link>
+                <Link href="/issue9/tations" passHref>
+                  <button>mandy-suzanne wong_fragmen / lamen - tations</button>
+                </Link>
+                <Link href="/issue9/bios" passHref>
+                  <button>issue9_bios</button>
+                </Link>
+              </div>
+            </div>
+            <div
+              className={styles.dropDown}
+              onMouseEnter={() => {
+                setIssueEightDropdownClass("issueContentOpen");
+              }}
+              onMouseLeave={() => {
+                setIssueEightDropdownClass("issueContentClosed");
+              }}
+            >
+              <Link href="/issue8" passHref>
+                <button>issue_8</button>
+              </Link>
+              <div className={styles[issueEightDropdownClass]}>
+                <Link href="/issue8" passHref>
+                  <button>new_sinews_issue8</button>
+                </Link>
+                <Link href="/issue8/father" passHref>
+                  <button>andrea harper_father figure</button>
+                </Link>
+                <Link href="/issue8/memory" passHref>
+                  <button>yongyu chen_tell the memory</button>
+                </Link>
+                <Link href="/issue8/nails" passHref>
+                  <button>cary stough_nails</button>
+                </Link>
+                <Link href="/issue8/fry" passHref>
+                  <button>logan fry_an If unfixed</button>
+                </Link>
+                <Link href="/issue8/credits" passHref>
+                  <button>abigail denton_post-credits scene</button>
+                </Link>
+                <Link href="/issue8/drug" passHref>
+                  <button>valerie hsiung_giving off deep earth</button>
+                </Link>
+                <Link href="/issue8/album" passHref>
+                  <button>alvin lu_the white album</button>
+                </Link>
+                <Link href="/issue8/houcek" passHref>
+                  <button>elise houcek_totally distant</button>
+                </Link>
+                <Link href="/issue8/videosouls" passHref>
+                  <button>gabriel palacios_videosouls</button>
+                </Link>
+                <Link href="/issue8/bonilla" passHref>
+                  <button>israel bonilla_harimàte</button>
+                </Link>
+                <Link href="/issue8/bios" passHref>
+                  <button>issue8_bios</button>
+                </Link>
+              </div>
+            </div>
             <div
               className={styles.dropDown}
               onMouseEnter={() => {
@@ -544,12 +675,12 @@ export default function Books() {
         />
       </div>
       <RightBlackTitle>
-      <span className={styles.authorName}>
-            k<span className={styles.uppercase}>a</span>i
-            <span className={styles.uppercase}>sa</span> s
-            <span className={styles.uppercase}>aa</span>ri
-            <span className={styles.uppercase}>n</span>en
-          </span>
+        <span className={styles.authorName}>
+          k<span className={styles.uppercase}>a</span>i
+          <span className={styles.uppercase}>sa</span> s
+          <span className={styles.uppercase}>aa</span>ri
+          <span className={styles.uppercase}>n</span>en
+        </span>
         <br />
         <br />
         <span className={styles.bookName}>Maitonaut</span>
@@ -563,7 +694,7 @@ export default function Books() {
         </span>
       </RightBlackTitle>
       <p className={styles.bookDescription}>
-      There is escapism, yes—but then there is transcendence. And the more{" "}
+        There is escapism, yes—but then there is transcendence. And the more{" "}
         <span className={styles.maitonautName}>Maitonaut</span>self-reveals the
         more we see hints of full blown eternity hidden within the blur of
         modern everydayness. Mixing poems and fiction and narrators with the
@@ -596,16 +727,16 @@ export default function Books() {
           </div>
         </Link>
       </LeftBlackTitle>
-      <br/>
-      <br/>
-      <br/>
-      <br/>
-      <br/>
-      <br/>
-      <br/>
-      <br/>
-      <br/>
-      <br/>
+      <br />
+      <br />
+      <br />
+      <br />
+      <br />
+      <br />
+      <br />
+      <br />
+      <br />
+      <br />
       <div className={styles.bookInnerContainerZero}>
         <br />
         <Image

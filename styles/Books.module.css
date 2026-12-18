@@ -95,7 +95,9 @@
   font-size: 0.86rem;
   background-color: #c0a5a5;
   color: white;
-  text-shadow: 1px 2px black, 2px 3px white;
+  text-shadow:
+    1px 2px black,
+    2px 3px white;
   padding: 9px 6px;
   opacity: 0.9;
   border: 2px groove white;
@@ -108,7 +110,7 @@
 
 .home {
   font-size: 0.76rem;
-  letter-spacing:-0.5px;
+  letter-spacing: -0.5px;
 }
 
 .siteNav > .dropDown > a > button,
@@ -164,8 +166,13 @@
   margin-top: -14vh;
   font-size: 2.6rem;
   color: snow;
-  text-shadow: 2px 2px black, 4px 4px #c0a5a5, 6px 6px black, 8px 8px white,
-    10px 10px black, 12px 12px 26px black;
+  text-shadow:
+    2px 2px black,
+    4px 4px #c0a5a5,
+    6px 6px black,
+    8px 8px white,
+    10px 10px black,
+    12px 12px 26px black;
   letter-spacing: 0.7rem;
 }
 
@@ -174,7 +181,10 @@
   font-family: "bickham-script-pro-3", sans-serif;
   font-weight: 300;
   color: #c0a5a5;
-  text-shadow: 1px 2px black, 3px 4px white, 4px 4px black;
+  text-shadow:
+    1px 2px black,
+    3px 4px white,
+    4px 4px black;
 }
 
 .uppercase {
@@ -205,18 +215,24 @@
   display: inline-block;
   font-size: 2.3rem;
   color: white;
-  text-shadow: 1px 1px black, 4px 4px 16px black;
+  text-shadow:
+    1px 1px black,
+    4px 4px 16px black;
   letter-spacing: -0.3rem;
 }
 
 .learnMoreSecondShadow {
   font-size: 4rem;
-  text-shadow: 1px 1px black, 4px 4px 16px black;
+  text-shadow:
+    1px 1px black,
+    4px 4px 16px black;
   letter-spacing: 0.1rem;
 }
 
 .bookName {
-  text-shadow: 2px 3px white, 3px 4px black;
+  text-shadow:
+    2px 3px white,
+    3px 4px black;
   text-transform: uppercase;
   font-style: italic;
   letter-spacing: 0.9rem;
@@ -226,7 +242,9 @@
 .bookClassification {
   display: inline-block;
   color: white;
-  text-shadow: 1px 1px black, 4px 4px 16px black;
+  text-shadow:
+    1px 1px black,
+    4px 4px 16px black;
   letter-spacing: 0.1rem;
   transform: rotate(-2deg);
 }
@@ -247,7 +265,8 @@
   line-height: 1.7em;
 }
 
-.planeName, .maitonautName {
+.planeName,
+.maitonautName {
   color: white;
   text-shadow: 1px 1px 16px black;
   text-transform: uppercase;
@@ -274,7 +293,7 @@
   .siteNav > .dropDown > a > button,
   .home,
   .about {
-    font-size: 0.8rem;
+    font-size: 0.7rem;
     padding: 5px 1px;
   }
 }
@@ -283,8 +302,25 @@
   .siteNav > .dropDown > a > button,
   .home,
   .about {
-    font-size: 0.97rem;
+    font-size: 0.9rem;
     padding: 3px 0;
+  }
+
+  .siteNav > .dropDown > a > button {
+    margin-right: 1px;
+  }
+}
+
+@media (width: 1210px) and (height: 834px) {
+  .siteNav > .dropDown > a > button,
+  .home,
+  .about {
+    font-size: 0.8rem;
+    padding: 3px 0;
+  }
+
+  .siteNav > .dropDown > a > button {
+    margin-right: 1px;
   }
 }
 
@@ -293,7 +329,7 @@
   .home,
   .about {
     font-size: 0.8rem;
-    padding: 3px 1px;
+    padding: 1px 2px;
   }
 }
 
@@ -306,7 +342,33 @@
   }
 
   .siteNav > .dropDown > a > button {
-    margin-right: 1vw;
+    margin-right: 1px;
+  }
+}
+
+@media (width: 1138px) and (height: 712px) {
+  .siteNav > .dropDown > a > button,
+  .home,
+  .about {
+    font-size: 0.72rem;
+    padding: 1px 2px;
+  }
+
+  .siteNav > .dropDown > a > button {
+    margin-right: 1px;
+  }
+}
+
+@media (width: 1133px) and (height: 744px) {
+  .siteNav > .dropDown > a > button,
+  .home,
+  .about {
+    font-size: 0.7rem;
+    padding: 1px 2px;
+  }
+
+  .siteNav > .dropDown > a > button {
+    margin-right: 1px;
   }
 }
 
@@ -352,12 +414,12 @@
   .home,
   .about {
     font-size: 0.7rem;
-    padding: 3px 0;
+    padding: 1px 2px;
     opacity: 0.9;
   }
 
   .siteNav > .dropDown > a > button {
-    margin-right: 5px;
+    margin-right: 1px;
   }
 }
 
@@ -366,7 +428,7 @@
   .home,
   .about {
     font-size: 0.7rem;
-    padding: 7px 1px;
+    padding: 1px 2px;
     opacity: 0.9;
   }
 }
@@ -413,22 +475,27 @@
   }
 }
 
-@media (max-width: 933px) and (orientation: landscape) {
+@media (max-width: 969px) and (orientation: landscape) {
   .iconPlusSitebar > div {
     width: 25vw;
     height: 45vh;
-    margin-top: 8vh;
     margin-left: 2vw;
     opacity: 0.9;
+  }
+
+  .siteNav {
+    margin-top:2vh;
   }
 
   .siteNav > .dropDown > a > button,
   .home,
   .about {
+    margin-bottom: 3px;
     padding: 2px 1px;
     width: 6.9rem;
-    font-size: 0.7em;
+    font-size: 0.62rem;
     opacity: 0.93;
+    text-shadow: 1px 1px black;
   }
 
   .home {
@@ -459,7 +526,7 @@
 @media (width: 912px) and (height: 1368px) {
   .siteNav {
     margin-right: 18vw;
-    margin-top:10vh;
+    margin-top: 10vh;
   }
 
   .siteNav > .dropDown > a > button,
@@ -477,7 +544,6 @@
 }
 
 @media (max-width: 883px) and (orientation: landscape) {
-
   .titleShadow {
     margin-top: 12vh;
   }
@@ -486,7 +552,7 @@
 @media (width: 853px) and (height: 1280px) {
   .siteNav {
     margin-right: 18vw;
-    margin-top:10vh;
+    margin-top: 10vh;
   }
 
   .siteNav > .dropDown > a > button,
@@ -529,8 +595,8 @@
 
   .siteNav > .dropDown > a > button,
   .about {
-    font-size: 1rem;
-    margin-bottom: 1.7vh;
+    font-size: 0.72rem;
+    margin-bottom: 1vh;
     padding: 2px 5px;
     opacity: 0.9;
   }
@@ -562,14 +628,14 @@
 
 @media (width: 800px) and (height: 1280px) {
   .siteNav {
-    margin-top:9vh;
+    margin-top: 9vh;
     margin-right: 18vw;
   }
 
   .siteNav > .dropDown > a > button,
   .about {
-    font-size: 1rem;
-    margin-bottom: 1.7vh;
+    font-size: 0.72rem;
+    margin-bottom: 1vh;
     padding: 2px 4px;
     opacity: 0.9;
   }
@@ -588,8 +654,8 @@
 
   .siteNav > .dropDown > a > button,
   .about {
-    font-size: 1rem;
-    margin-bottom: 1.7vh;
+    font-size: 0.7rem;
+    margin-bottom: 1vh;
     padding: 2px 2px;
     opacity: 0.9;
   }
@@ -600,7 +666,8 @@
   }
 }
 
-@media (max-width: 431px) and (orientation: portrait) {
+@media (max-width: 541px) and (orientation: portrait) {
+
   .titleShadow {
     font-size: 2rem;
     letter-spacing: 0.9rem;
@@ -609,6 +676,15 @@
   .bookDescription {
     max-width: 70vw;
     margin-left: 30vw;
+  }
+
+  .siteNav {
+    margin-top:2vh;
+  }
+
+  .siteNav > .dropDown > a > button,
+  .about {
+    text-shadow: 1px 1px black;
   }
 
   .home {
