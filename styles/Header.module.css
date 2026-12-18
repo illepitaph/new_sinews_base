@@ -128,7 +128,8 @@
 
 .home {
   color: white;
-  text-shadow: 1px 1px gray;
+  font-size: 0.73rem;
+  text-shadow: 2px 2px gray;
 }
 
 .uppercase {
