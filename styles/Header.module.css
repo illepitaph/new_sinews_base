@@ -92,7 +92,7 @@
 .about {
   border: none;
   font-family: "lores-9-plus-narrow", monospace;
-  font-size: 0.81rem;
+  font-size: 0.8rem;
   background-color: black;
   color: #c0a5a5;
   opacity: 0.84;
@@ -100,7 +100,7 @@
   border: 3px inset white;
   border-radius: 45px;
   text-transform: lowercase;
-  letter-spacing: 0.2px;
+  letter-spacing: 0.1px;
   cursor: pointer;
   transition: 1.2s background-color;
   z-index: 99;
