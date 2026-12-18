@@ -100,7 +100,7 @@
   border: 3px inset white;
   border-radius: 45px;
   text-transform: lowercase;
-  letter-spacing: 0.1px;
+  letter-spacing: 0;
   cursor: pointer;
   transition: 1.2s background-color;
   z-index: 99;
