@@ -281,15 +281,15 @@ export default function AirplantTwo() {
           <br />
           <br />
           click
-          <Link href="/fake/airplant" passHref>
+          <Link href="/issue10/airplant" passHref>
             <span className={styles.click}>h e r e</span>
           </Link>
           +++{" "}
-          <Link href="/fake/airplant" passHref>
+          <Link href="/issue10/airplant" passHref>
             <span className={styles.click}>reclick</span>
           </Link>{" "}
           later +++{" "}
-          <Link href="/fake/airplant" passHref>
+          <Link href="/issue10/airplant" passHref>
             <span className={styles.click}>reclick</span>
           </Link>{" "}
           later still to find the poem lose-become itself afresh
