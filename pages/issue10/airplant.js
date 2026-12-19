@@ -307,24 +307,6 @@ export default function Airplant() {
         <br />
         <br />
         <br />
-
-         <h3 className={styles.poemOne}>
-          {" "}
-          i know this is a mobilecentric app but ... <br />
-        <br />
-
-          you should definitely if possible be <br />
-        <br />
-        reading new_sinews on a laptop++sized screen
-         <br />
-        <br />
-4 the full sensory experience
-         <br />
-        <br />
-        sorry i don't make the rules !!
-          <br />
-          <br />
-          </h3>
         <Footer />
       </>
     );
