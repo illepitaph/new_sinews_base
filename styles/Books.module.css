@@ -491,8 +491,7 @@
   .home,
   .about {
     margin-bottom: 3px;
-    padding: 2px 1px;
-    width: 6.9rem;
+    padding: 1px 1px;
     font-size: 0.62rem;
     opacity: 0.93;
     text-shadow: 1px 1px black;
@@ -547,13 +546,6 @@
   .titleShadow {
     margin-top: 12vh;
   }
-
-  .siteNav > .dropDown > a > button,
-  .home,
-  .about {
-    margin-bottom: 1px;
-  }
-
 }
 
 @media (width: 853px) and (height: 1280px) {
