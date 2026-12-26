@@ -92,12 +92,12 @@
 .about {
   border: none;
   font-family: "lores-9-plus-narrow", monospace;
-  font-size: 0.86rem;
+  font-size: 0.8rem;
   background-color: #c0a5a5;
   color: white;
   text-shadow:
     1px 2px 4px black;
-  padding: 9px 6px;
+  padding: 5px 3px;
   opacity: 0.9;
   border: 2px groove white;
   border-radius: 45px;
@@ -108,7 +108,7 @@
 }
 
 .home {
-  font-size: 0.76rem;
+  font-size: 0.73rem;
   letter-spacing: -0.5px;
 }
 
