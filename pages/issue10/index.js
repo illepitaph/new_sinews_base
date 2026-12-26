@@ -1,8 +1,8 @@
 import Head from "next/head";
 import Link from "next/link";
 import styles from "../../styles/Issue10.module.css";
-Issue10.title = "new_sinews issue10";
-Issue10.pieceName = "new_sinews issue10";
+Issue10.title = "new_sinews issue10++";
+Issue10.pieceName = "new_sinews issue10++";
 Issue10.description =
   "_newsinews issue10_Yanara Friedland+Matthew Moore+Jancie Creaney+Chekwube Danladi+Adrienne Raphel+Alex Nai+Liola Mattheis+Zachary Gary+Brendan White+Alvin Lu+Rebecca Ariel Porte+Alex Tretbar+Olga Mikolaivna+Kat Meads+Brandan Griffin+Mike Corrao+Genta Nishku";
 Issue10.image = "https://www.newnewsinews.com/images/Issue10CoverMeta.jpg";
